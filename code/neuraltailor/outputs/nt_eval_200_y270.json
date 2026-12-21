@@ -1,0 +1,117 @@
+{
+  "view": "D:/nt_view_20",
+  "yaw": 270,
+  "y0": 100.0,
+  "n_total": 200,
+  "per_type": {
+    "dress_sleeveless": {
+      "num_panels_accuracy": 0.2916666567325592,
+      "num_edges_accuracy": 0.3541666567325592,
+      "panel_shape_l2": 21.76603889465332,
+      "rotation_l2": 0.22686786949634552,
+      "translation_l2": 7.230185031890869,
+      "corr_num_edges_accuracy": 0.5416666865348816,
+      "corr_panel_shape_l2": 18.267946243286133,
+      "n": 20
+    },
+    "jumpsuit_sleeveless": {
+      "num_panels_accuracy": 0.125,
+      "num_edges_accuracy": 0.7847221493721008,
+      "panel_shape_l2": 9.89025592803955,
+      "rotation_l2": 0.19765226542949677,
+      "translation_l2": 7.325512409210205,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 5.728329181671143,
+      "n": 20
+    },
+    "pants_straight_sides": {
+      "num_panels_accuracy": 0.2083333283662796,
+      "num_edges_accuracy": 0.8229166865348816,
+      "panel_shape_l2": 12.104382514953613,
+      "rotation_l2": 0.1904628872871399,
+      "translation_l2": 5.406485080718994,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 6.045990943908691,
+      "n": 20
+    },
+    "skirt_2_panels": {
+      "num_panels_accuracy": 0.1666666716337204,
+      "num_edges_accuracy": 0.6458333134651184,
+      "panel_shape_l2": 21.130014419555664,
+      "rotation_l2": 0.17839212715625763,
+      "translation_l2": 3.8255398273468018,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 10.166341781616211,
+      "n": 20
+    },
+    "skirt_4_panels": {
+      "num_panels_accuracy": 0.4166666567325592,
+      "num_edges_accuracy": 0.7083333134651184,
+      "panel_shape_l2": 14.421263694763184,
+      "rotation_l2": 0.1717657595872879,
+      "translation_l2": 3.5477993488311768,
+      "corr_num_edges_accuracy": 0.7083333134651184,
+      "corr_panel_shape_l2": 12.678337097167969,
+      "n": 20
+    },
+    "skirt_8_panels": {
+      "num_panels_accuracy": 0.3333333432674408,
+      "num_edges_accuracy": 0.5625,
+      "panel_shape_l2": 17.047983169555664,
+      "rotation_l2": 0.2503123879432678,
+      "translation_l2": 5.096382141113281,
+      "corr_num_edges_accuracy": 0.9083333015441895,
+      "corr_panel_shape_l2": 5.982803821563721,
+      "n": 20
+    },
+    "tee": {
+      "num_panels_accuracy": 0.2083333283662796,
+      "num_edges_accuracy": 0.2569444477558136,
+      "panel_shape_l2": 19.807071685791016,
+      "rotation_l2": 0.3078272342681885,
+      "translation_l2": 15.846766471862793,
+      "corr_num_edges_accuracy": 0.1666666716337204,
+      "corr_panel_shape_l2": 21.48833465576172,
+      "n": 20
+    },
+    "tee_sleeveless": {
+      "num_panels_accuracy": 0.375,
+      "num_edges_accuracy": 0.5416666865348816,
+      "panel_shape_l2": 13.95598316192627,
+      "rotation_l2": 0.12116525322198868,
+      "translation_l2": 5.497752666473389,
+      "corr_num_edges_accuracy": 0.694444477558136,
+      "corr_panel_shape_l2": 8.04074764251709,
+      "n": 20
+    },
+    "wb_dress_sleeveless": {
+      "num_panels_accuracy": 0.4166666567325592,
+      "num_edges_accuracy": 0.7013888955116272,
+      "panel_shape_l2": 9.8100004196167,
+      "rotation_l2": 0.20400042831897736,
+      "translation_l2": 6.717718601226807,
+      "corr_num_edges_accuracy": 0.805555522441864,
+      "corr_panel_shape_l2": 8.034884452819824,
+      "n": 20
+    },
+    "wb_pants_straight": {
+      "num_panels_accuracy": 0.4166666567325592,
+      "num_edges_accuracy": 0.7013888955116272,
+      "panel_shape_l2": 8.695507049560547,
+      "rotation_l2": 0.19627533853054047,
+      "translation_l2": 6.123388767242432,
+      "corr_num_edges_accuracy": 0.8611111640930176,
+      "corr_panel_shape_l2": 5.2140116691589355,
+      "n": 20
+    }
+  },
+  "overall": {
+    "num_panels_accuracy": 0.2958333298563957,
+    "num_edges_accuracy": 0.6079861044883728,
+    "panel_shape_l2": 14.862850093841553,
+    "rotation_l2": 0.20447215512394906,
+    "translation_l2": 6.6617530345916744,
+    "corr_num_edges_accuracy": NaN,
+    "corr_panel_shape_l2": 10.164772748947144
+  }
+}

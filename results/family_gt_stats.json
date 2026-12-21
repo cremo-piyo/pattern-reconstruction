@@ -1,0 +1,56 @@
+{
+  "dress_sleeveless": {
+    "garments": 320,
+    "mean_trans_mag": 31.76985121173409,
+    "trans_spread": 30.43385723911043,
+    "mean_gt_panels": 4.0
+  },
+  "jumpsuit_sleeveless": {
+    "garments": 504,
+    "mean_trans_mag": 31.66813321171899,
+    "trans_spread": 32.467707829571935,
+    "mean_gt_panels": 6.0
+  },
+  "tee + pants_straight_sides": {
+    "garments": 86,
+    "mean_trans_mag": 36.30911194158229,
+    "trans_spread": 36.64533437610969,
+    "mean_gt_panels": 10.0
+  },
+  "tee + skirt": {
+    "garments": 157,
+    "mean_trans_mag": 39.6751804519344,
+    "trans_spread": 40.597161448372276,
+    "mean_gt_panels": 11.04
+  },
+  "tee + wb_pants_straight": {
+    "garments": 60,
+    "mean_trans_mag": 32.467139862862574,
+    "trans_spread": 33.93753133019994,
+    "mean_gt_panels": 12.0
+  },
+  "tee_sleeveless + pants_straight_sides": {
+    "garments": 88,
+    "mean_trans_mag": 30.05210138258293,
+    "trans_spread": 30.97225909178004,
+    "mean_gt_panels": 6.0
+  },
+  "tee_sleeveless + skirt": {
+    "garments": 236,
+    "mean_trans_mag": 35.14381532975044,
+    "trans_spread": 33.154004491529015,
+    "mean_gt_panels": 6.96
+  },
+  "tee_sleeveless + wb_pants_straight": {
+    "garments": 76,
+    "mean_trans_mag": 25.853395904253215,
+    "trans_spread": 27.454070020124362,
+    "mean_gt_panels": 8.0
+  },
+  "wb_dress_sleeveless": {
+    "garments": 180,
+    "mean_trans_mag": 31.26104497331182,
+    "trans_spread": 30.4041239369401,
+    "mean_gt_panels": 6.0
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "view": "D:/nt_view_smoke",
+  "yaw": 270,
+  "y0": 100.0,
+  "n_total": 80,
+  "per_type": {
+    "dress_sleeveless": {
+      "num_panels_accuracy": 0.375,
+      "num_edges_accuracy": 0.53125,
+      "panel_shape_l2": 15.915002822875977,
+      "rotation_l2": 0.18938015401363373,
+      "translation_l2": 6.12443733215332,
+      "corr_num_edges_accuracy": 0.8333333730697632,
+      "corr_panel_shape_l2": 8.28158187866211,
+      "n": 8
+    },
+    "jumpsuit_sleeveless": {
+      "num_panels_accuracy": 0.125,
+      "num_edges_accuracy": 0.7708333730697632,
+      "panel_shape_l2": 9.492568969726562,
+      "rotation_l2": 0.18387752771377563,
+      "translation_l2": 6.489476680755615,
+      "corr_num_edges_accuracy": 1.0,
+      "corr_panel_shape_l2": 5.0136613845825195,
+      "n": 8
+    },
+    "pants_straight_sides": {
+      "num_panels_accuracy": 0.5,
+      "num_edges_accuracy": 0.9375,
+      "panel_shape_l2": 10.281951904296875,
+      "rotation_l2": 0.14682799577713013,
+      "translation_l2": 4.544923782348633,
+      "corr_num_edges_accuracy": 0.9375,
+      "corr_panel_shape_l2": 9.662787437438965,
+      "n": 8
+    },
+    "skirt_2_panels": {
+      "num_panels_accuracy": 0.25,
+      "num_edges_accuracy": 0.5625,
+      "panel_shape_l2": 24.973386764526367,
+      "rotation_l2": 0.14311553537845612,
+      "translation_l2": 3.1962056159973145,
+      "corr_num_edges_accuracy": 1.0,
+      "corr_panel_shape_l2": 11.188295364379883,
+      "n": 8
+    },
+    "skirt_4_panels": {
+      "num_panels_accuracy": 0.25,
+      "num_edges_accuracy": 0.84375,
+      "panel_shape_l2": 14.11925220489502,
+      "rotation_l2": 0.18844662606716156,
+      "translation_l2": 4.033339023590088,
+      "corr_num_edges_accuracy": 1.0,
+      "corr_panel_shape_l2": 7.639289379119873,
+      "n": 8
+    },
+    "skirt_8_panels": {
+      "num_panels_accuracy": 0.25,
+      "num_edges_accuracy": 0.609375,
+      "panel_shape_l2": 16.727052688598633,
+      "rotation_l2": 0.2521205246448517,
+      "translation_l2": 4.7938127517700195,
+      "corr_num_edges_accuracy": 0.9375,
+      "corr_panel_shape_l2": 4.797097682952881,
+      "n": 8
+    },
+    "tee": {
+      "num_panels_accuracy": 0.125,
+      "num_edges_accuracy": 0.2708333432674408,
+      "panel_shape_l2": 17.98474884033203,
+      "rotation_l2": 0.3083973526954651,
+      "translation_l2": 14.888162612915039,
+      "corr_num_edges_accuracy": 0.0,
+      "corr_panel_shape_l2": 25.929458618164062,
+      "n": 8
+    },
+    "tee_sleeveless": {
+      "num_panels_accuracy": 0.625,
+      "num_edges_accuracy": 0.75,
+      "panel_shape_l2": 10.111135482788086,
+      "rotation_l2": 0.10207125544548035,
+      "translation_l2": 4.269253730773926,
+      "corr_num_edges_accuracy": 1.0,
+      "corr_panel_shape_l2": 7.591920375823975,
+      "n": 8
+    },
+    "wb_dress_sleeveless": {
+      "num_panels_accuracy": 0.5,
+      "num_edges_accuracy": 0.7500000596046448,
+      "panel_shape_l2": 6.171485900878906,
+      "rotation_l2": 0.17454804480075836,
+      "translation_l2": 6.480926036834717,
+      "corr_num_edges_accuracy": 0.7916666269302368,
+      "corr_panel_shape_l2": 5.93043327331543,
+      "n": 8
+    },
+    "wb_pants_straight": {
+      "num_panels_accuracy": 0.25,
+      "num_edges_accuracy": 0.6666666865348816,
+      "panel_shape_l2": 11.668907165527344,
+      "rotation_l2": 0.20561401546001434,
+      "translation_l2": 6.726086139678955,
+      "corr_num_edges_accuracy": 0.8333333730697632,
+      "corr_panel_shape_l2": 3.9161126613616943,
+      "n": 8
+    }
+  },
+  "overall": {
+    "num_panels_accuracy": 0.325,
+    "num_edges_accuracy": 0.6692708462476731,
+    "panel_shape_l2": 13.74454927444458,
+    "rotation_l2": 0.1894399031996727,
+    "translation_l2": 6.154662370681763,
+    "corr_num_edges_accuracy": 0.8333333373069763,
+    "corr_panel_shape_l2": 8.99506380558014
+  }
+}

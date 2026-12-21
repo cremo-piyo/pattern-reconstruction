@@ -1,0 +1,6 @@
+{
+  "output": "D:/sewfactory/outputs",
+  "datasets_path": "D:/sewfactory/data",
+  "sim_root": null,
+  "wandb_username": ""
+}

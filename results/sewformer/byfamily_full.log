@@ -1,0 +1,1315 @@
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+GarmentDetrDataset::Info::Collecting all datasets (no sub-folders) to use
+GarmentDetrDataset::Info::Total valid datanames is 81936
+GarmentDetrDataset::Info::Storing datapoints ground_truth info in memory
+255
+No Test set, Stop
+RealisticDatasetDetrWrapper::Loading data split from data_configs/eval_split_full.json
+progress 0, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1
+progress 1000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1001
+progress 2000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2001
+progress 3000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3001
+progress 4000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4001
+progress 5000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5001
+progress 6000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6001
+progress 7000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7001
+progress 8000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=8001
+progress 9000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9001
+progress 10000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10001
+progress 11000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=11001
+progress 12000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=12001
+progress 13000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=13001
+progress 14000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=14001
+progress 15000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=15001
+progress 16000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=16001
+progress 17000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=17001
+progress 18000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=18001
+progress 19000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=19001
+progress 20000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=20001
+progress 21000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=21001
+progress 22000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=22001
+progress 23000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=23001
+progress 24000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=24001
+progress 25000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=25001
+progress 26000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=26001
+progress 27000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=27001
+progress 28000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=28001
+progress 29000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=29001
+progress 30000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=30001
+progress 31000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=31001
+progress 32000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=32001
+progress 33000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=33001
+progress 34000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=34001
+progress 35000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=35001
+progress 36000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=36001
+progress 37000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=37001
+progress 38000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=38001
+progress 39000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=39001
+progress 40000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=40001
+progress 41000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=41001
+progress 42000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=42001
+progress 43000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=43001
+progress 44000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=44001
+progress 45000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=45001
+progress 46000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=46001
+progress 47000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=47001
+progress 48000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=48001
+progress 49000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=49001
+progress 50000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=50001
+progress 51000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=51001
+progress 52000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=52001
+progress 53000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=53001
+progress 54000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=54001
+progress 55000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=55001
+progress 56000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=56001
+progress 57000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=57001
+progress 58000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=58001
+progress 59000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=59001
+progress 60000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=60001
+progress 61000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=61001
+progress 62000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=62001
+progress 63000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=63001
+progress 64000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=64001
+progress 65000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=65001
+progress 66000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=66001
+progress 67000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=67001
+progress 68000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=68001
+progress 69000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=69001
+progress 70000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=70001
+progress 71000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=71001
+progress 72000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=72001
+progress 73000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=73001
+progress 74000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=74001
+progress 75000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=75001
+progress 76000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=76001
+progress 77000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=77001
+progress 78000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=78001
+progress 79000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=79001
+progress 80000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=80001
+progress 81000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=81001
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 81936
+RealisticDatasetDetrWrapper:: Load Dataset split: data_configs/eval_split_full.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+qualitative targets: 27 garments
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\dress_sleeveless.json
+progress 0, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1
+progress 1000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1001
+progress 2000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2001
+progress 3000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3001
+progress 4000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4001
+progress 5000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5001
+progress 6000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6001
+progress 7000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7001
+progress 8000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=8001
+progress 9000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9001
+progress 10000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10001
+progress 11000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=11001
+progress 12000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=12001
+progress 13000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=13001
+progress 14000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=14001
+progress 15000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=15001
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 15360
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\dress_sleeveless.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family dress_sleeveless: 320 garments, 15360 datapoints, 1920 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: dress_sleeveless_02OIQPCOWU (dress_sleeveless) shape_proxy=4.32
+  [dress_sleeveless] batch 20/1920  51s
+  [dress_sleeveless] batch 40/1920  61s
+  [dress_sleeveless] batch 60/1920  72s
+  [dress_sleeveless] batch 80/1920  82s
+  [dress_sleeveless] batch 100/1920  92s
+  [dress_sleeveless] batch 120/1920  102s
+  [dress_sleeveless] batch 140/1920  113s
+  [dress_sleeveless] batch 160/1920  123s
+  [dress_sleeveless] batch 180/1920  134s
+  [dress_sleeveless] batch 200/1920  144s
+  [dress_sleeveless] batch 220/1920  156s
+  [dress_sleeveless] batch 240/1920  167s
+  [dress_sleeveless] batch 260/1920  177s
+  [dress_sleeveless] batch 280/1920  187s
+  [dress_sleeveless] batch 300/1920  198s
+  [dress_sleeveless] batch 320/1920  208s
+  [dress_sleeveless] batch 340/1920  218s
+  [dress_sleeveless] batch 360/1920  229s
+  [dress_sleeveless] batch 380/1920  239s
+  [dress_sleeveless] batch 400/1920  250s
+  [dress_sleeveless] batch 420/1920  261s
+  [dress_sleeveless] batch 440/1920  272s
+  [dress_sleeveless] batch 460/1920  283s
+  [dress_sleeveless] batch 480/1920  294s
+  [dress_sleeveless] batch 500/1920  306s
+  [dress_sleeveless] batch 520/1920  317s
+  [dress_sleeveless] batch 540/1920  329s
+  [dress_sleeveless] batch 560/1920  340s
+  [dress_sleeveless] batch 580/1920  352s
+  [dress_sleeveless] batch 600/1920  364s
+  [dress_sleeveless] batch 620/1920  375s
+  [dress_sleeveless] batch 640/1920  387s
+  [dress_sleeveless] batch 660/1920  399s
+  [dress_sleeveless] batch 680/1920  411s
+  [dress_sleeveless] batch 700/1920  423s
+  [dress_sleeveless] batch 720/1920  434s
+  [dress_sleeveless] batch 740/1920  446s
+  [dress_sleeveless] batch 760/1920  458s
+  [dress_sleeveless] batch 780/1920  470s
+  [dress_sleeveless] batch 800/1920  482s
+  [dress_sleeveless] batch 820/1920  493s
+  [dress_sleeveless] batch 840/1920  505s
+  [dress_sleeveless] batch 860/1920  516s
+  [dress_sleeveless] batch 880/1920  528s
+  [dress_sleeveless] batch 900/1920  539s
+  [dress_sleeveless] batch 920/1920  551s
+  [dress_sleeveless] batch 940/1920  563s
+  [dress_sleeveless] batch 960/1920  575s
+  saved qualitative: dress_sleeveless_HBI6U43HPE (dress_sleeveless) shape_proxy=4.62
+  [dress_sleeveless] batch 980/1920  586s
+  [dress_sleeveless] batch 1000/1920  598s
+  [dress_sleeveless] batch 1020/1920  610s
+  [dress_sleeveless] batch 1040/1920  622s
+  [dress_sleeveless] batch 1060/1920  634s
+  [dress_sleeveless] batch 1080/1920  646s
+  [dress_sleeveless] batch 1100/1920  658s
+  [dress_sleeveless] batch 1120/1920  670s
+  [dress_sleeveless] batch 1140/1920  681s
+  [dress_sleeveless] batch 1160/1920  692s
+  [dress_sleeveless] batch 1180/1920  703s
+  [dress_sleeveless] batch 1200/1920  715s
+  [dress_sleeveless] batch 1220/1920  727s
+  [dress_sleeveless] batch 1240/1920  739s
+  [dress_sleeveless] batch 1260/1920  749s
+  [dress_sleeveless] batch 1280/1920  759s
+  [dress_sleeveless] batch 1300/1920  769s
+  [dress_sleeveless] batch 1320/1920  780s
+  [dress_sleeveless] batch 1340/1920  790s
+  [dress_sleeveless] batch 1360/1920  800s
+  [dress_sleeveless] batch 1380/1920  811s
+  [dress_sleeveless] batch 1400/1920  821s
+  [dress_sleeveless] batch 1420/1920  832s
+  [dress_sleeveless] batch 1440/1920  842s
+  [dress_sleeveless] batch 1460/1920  853s
+  [dress_sleeveless] batch 1480/1920  863s
+  [dress_sleeveless] batch 1500/1920  873s
+  [dress_sleeveless] batch 1520/1920  884s
+  [dress_sleeveless] batch 1540/1920  894s
+  [dress_sleeveless] batch 1560/1920  904s
+  [dress_sleeveless] batch 1580/1920  915s
+  [dress_sleeveless] batch 1600/1920  925s
+  [dress_sleeveless] batch 1620/1920  935s
+  [dress_sleeveless] batch 1640/1920  945s
+  [dress_sleeveless] batch 1660/1920  956s
+  [dress_sleeveless] batch 1680/1920  966s
+  [dress_sleeveless] batch 1700/1920  976s
+  [dress_sleeveless] batch 1720/1920  987s
+  [dress_sleeveless] batch 1740/1920  997s
+  [dress_sleeveless] batch 1760/1920  1008s
+  [dress_sleeveless] batch 1780/1920  1018s
+  [dress_sleeveless] batch 1800/1920  1029s
+  [dress_sleeveless] batch 1820/1920  1039s
+  [dress_sleeveless] batch 1840/1920  1050s
+  [dress_sleeveless] batch 1860/1920  1061s
+  [dress_sleeveless] batch 1880/1920  1071s
+  [dress_sleeveless] batch 1900/1920  1082s
+  saved qualitative: dress_sleeveless_ZXLRC6PK9Q (dress_sleeveless) shape_proxy=4.71
+  [dress_sleeveless] batch 1920/1920  1092s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+--- dress_sleeveless: 0.94296875 panels, 0.9851399739583333 edges, shape 4.015174660769602, trans 0.5706723299032698  [1093s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\jumpsuit_sleeveless.json
+progress 16000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=641
+progress 17000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1641
+progress 18000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2641
+progress 19000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3641
+progress 20000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4641
+progress 21000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5641
+progress 22000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6641
+progress 23000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7641
+progress 24000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=8641
+progress 25000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9641
+progress 26000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10641
+progress 27000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=11641
+progress 28000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=12641
+progress 29000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=13641
+progress 30000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=14641
+progress 31000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=15641
+progress 32000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=16641
+progress 33000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=17641
+progress 34000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=18641
+progress 35000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=19641
+progress 36000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=20641
+progress 37000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=21641
+progress 38000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=22641
+progress 39000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=23641
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 24192
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\jumpsuit_sleeveless.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family jumpsuit_sleeveless: 504 garments, 24192 datapoints, 3024 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: jumpsuit_sleeveless_AJ02TBK5LJ (jumpsuit_sleeveless) shape_proxy=4.26
+  [jumpsuit_sleeveless] batch 20/3024  51s
+  [jumpsuit_sleeveless] batch 40/3024  63s
+  [jumpsuit_sleeveless] batch 60/3024  74s
+  [jumpsuit_sleeveless] batch 80/3024  86s
+  [jumpsuit_sleeveless] batch 100/3024  97s
+  [jumpsuit_sleeveless] batch 120/3024  109s
+  [jumpsuit_sleeveless] batch 140/3024  121s
+  [jumpsuit_sleeveless] batch 160/3024  133s
+  [jumpsuit_sleeveless] batch 180/3024  144s
+  [jumpsuit_sleeveless] batch 200/3024  156s
+  [jumpsuit_sleeveless] batch 220/3024  167s
+  [jumpsuit_sleeveless] batch 240/3024  179s
+  [jumpsuit_sleeveless] batch 260/3024  190s
+  [jumpsuit_sleeveless] batch 280/3024  202s
+  [jumpsuit_sleeveless] batch 300/3024  213s
+  [jumpsuit_sleeveless] batch 320/3024  225s
+  [jumpsuit_sleeveless] batch 340/3024  237s
+  [jumpsuit_sleeveless] batch 360/3024  248s
+  [jumpsuit_sleeveless] batch 380/3024  260s
+  [jumpsuit_sleeveless] batch 400/3024  271s
+  [jumpsuit_sleeveless] batch 420/3024  283s
+  [jumpsuit_sleeveless] batch 440/3024  294s
+  [jumpsuit_sleeveless] batch 460/3024  306s
+  [jumpsuit_sleeveless] batch 480/3024  317s
+  [jumpsuit_sleeveless] batch 500/3024  329s
+  [jumpsuit_sleeveless] batch 520/3024  340s
+  [jumpsuit_sleeveless] batch 540/3024  351s
+  [jumpsuit_sleeveless] batch 560/3024  363s
+  [jumpsuit_sleeveless] batch 580/3024  374s
+  [jumpsuit_sleeveless] batch 600/3024  386s
+  [jumpsuit_sleeveless] batch 620/3024  397s
+  [jumpsuit_sleeveless] batch 640/3024  409s
+  [jumpsuit_sleeveless] batch 660/3024  421s
+  [jumpsuit_sleeveless] batch 680/3024  432s
+  [jumpsuit_sleeveless] batch 700/3024  444s
+  [jumpsuit_sleeveless] batch 720/3024  456s
+  [jumpsuit_sleeveless] batch 740/3024  467s
+  [jumpsuit_sleeveless] batch 760/3024  479s
+  [jumpsuit_sleeveless] batch 780/3024  490s
+  [jumpsuit_sleeveless] batch 800/3024  502s
+  [jumpsuit_sleeveless] batch 820/3024  514s
+  [jumpsuit_sleeveless] batch 840/3024  525s
+  [jumpsuit_sleeveless] batch 860/3024  537s
+  [jumpsuit_sleeveless] batch 880/3024  549s
+  [jumpsuit_sleeveless] batch 900/3024  560s
+  [jumpsuit_sleeveless] batch 920/3024  572s
+  [jumpsuit_sleeveless] batch 940/3024  584s
+  [jumpsuit_sleeveless] batch 960/3024  595s
+  [jumpsuit_sleeveless] batch 980/3024  607s
+  [jumpsuit_sleeveless] batch 1000/3024  619s
+  [jumpsuit_sleeveless] batch 1020/3024  630s
+  [jumpsuit_sleeveless] batch 1040/3024  642s
+  [jumpsuit_sleeveless] batch 1060/3024  653s
+  [jumpsuit_sleeveless] batch 1080/3024  665s
+  [jumpsuit_sleeveless] batch 1100/3024  676s
+  [jumpsuit_sleeveless] batch 1120/3024  688s
+  [jumpsuit_sleeveless] batch 1140/3024  699s
+  [jumpsuit_sleeveless] batch 1160/3024  711s
+  [jumpsuit_sleeveless] batch 1180/3024  722s
+  [jumpsuit_sleeveless] batch 1200/3024  733s
+  [jumpsuit_sleeveless] batch 1220/3024  745s
+  [jumpsuit_sleeveless] batch 1240/3024  757s
+  [jumpsuit_sleeveless] batch 1260/3024  768s
+  [jumpsuit_sleeveless] batch 1280/3024  779s
+  [jumpsuit_sleeveless] batch 1300/3024  791s
+  [jumpsuit_sleeveless] batch 1320/3024  802s
+  [jumpsuit_sleeveless] batch 1340/3024  814s
+  [jumpsuit_sleeveless] batch 1360/3024  825s
+  [jumpsuit_sleeveless] batch 1380/3024  837s
+  [jumpsuit_sleeveless] batch 1400/3024  848s
+  [jumpsuit_sleeveless] batch 1420/3024  860s
+  [jumpsuit_sleeveless] batch 1440/3024  871s
+  [jumpsuit_sleeveless] batch 1460/3024  883s
+  [jumpsuit_sleeveless] batch 1480/3024  894s
+  [jumpsuit_sleeveless] batch 1500/3024  906s
+  saved qualitative: jumpsuit_sleeveless_PAIRYZYZHS (jumpsuit_sleeveless) shape_proxy=4.06
+  [jumpsuit_sleeveless] batch 1520/3024  917s
+  [jumpsuit_sleeveless] batch 1540/3024  929s
+  [jumpsuit_sleeveless] batch 1560/3024  940s
+  [jumpsuit_sleeveless] batch 1580/3024  952s
+  [jumpsuit_sleeveless] batch 1600/3024  963s
+  [jumpsuit_sleeveless] batch 1620/3024  974s
+  [jumpsuit_sleeveless] batch 1640/3024  986s
+  [jumpsuit_sleeveless] batch 1660/3024  997s
+  [jumpsuit_sleeveless] batch 1680/3024  1009s
+  [jumpsuit_sleeveless] batch 1700/3024  1020s
+  [jumpsuit_sleeveless] batch 1720/3024  1032s
+  [jumpsuit_sleeveless] batch 1740/3024  1043s
+  [jumpsuit_sleeveless] batch 1760/3024  1054s
+  [jumpsuit_sleeveless] batch 1780/3024  1066s
+  [jumpsuit_sleeveless] batch 1800/3024  1078s
+  [jumpsuit_sleeveless] batch 1820/3024  1089s
+  [jumpsuit_sleeveless] batch 1840/3024  1101s
+  [jumpsuit_sleeveless] batch 1860/3024  1112s
+  [jumpsuit_sleeveless] batch 1880/3024  1123s
+  [jumpsuit_sleeveless] batch 1900/3024  1135s
+  [jumpsuit_sleeveless] batch 1920/3024  1146s
+  [jumpsuit_sleeveless] batch 1940/3024  1158s
+  [jumpsuit_sleeveless] batch 1960/3024  1169s
+  [jumpsuit_sleeveless] batch 1980/3024  1181s
+  [jumpsuit_sleeveless] batch 2000/3024  1192s
+  [jumpsuit_sleeveless] batch 2020/3024  1204s
+  [jumpsuit_sleeveless] batch 2040/3024  1215s
+  [jumpsuit_sleeveless] batch 2060/3024  1227s
+  [jumpsuit_sleeveless] batch 2080/3024  1238s
+  [jumpsuit_sleeveless] batch 2100/3024  1250s
+  [jumpsuit_sleeveless] batch 2120/3024  1261s
+  [jumpsuit_sleeveless] batch 2140/3024  1273s
+  [jumpsuit_sleeveless] batch 2160/3024  1284s
+  [jumpsuit_sleeveless] batch 2180/3024  1296s
+  [jumpsuit_sleeveless] batch 2200/3024  1307s
+  [jumpsuit_sleeveless] batch 2220/3024  1319s
+  [jumpsuit_sleeveless] batch 2240/3024  1330s
+  [jumpsuit_sleeveless] batch 2260/3024  1342s
+  [jumpsuit_sleeveless] batch 2280/3024  1353s
+  [jumpsuit_sleeveless] batch 2300/3024  1364s
+  [jumpsuit_sleeveless] batch 2320/3024  1376s
+  [jumpsuit_sleeveless] batch 2340/3024  1388s
+  [jumpsuit_sleeveless] batch 2360/3024  1399s
+  [jumpsuit_sleeveless] batch 2380/3024  1411s
+  [jumpsuit_sleeveless] batch 2400/3024  1422s
+  [jumpsuit_sleeveless] batch 2420/3024  1434s
+  [jumpsuit_sleeveless] batch 2440/3024  1445s
+  [jumpsuit_sleeveless] batch 2460/3024  1457s
+  [jumpsuit_sleeveless] batch 2480/3024  1468s
+  [jumpsuit_sleeveless] batch 2500/3024  1479s
+  [jumpsuit_sleeveless] batch 2520/3024  1491s
+  [jumpsuit_sleeveless] batch 2540/3024  1502s
+  [jumpsuit_sleeveless] batch 2560/3024  1514s
+  [jumpsuit_sleeveless] batch 2580/3024  1525s
+  [jumpsuit_sleeveless] batch 2600/3024  1537s
+  [jumpsuit_sleeveless] batch 2620/3024  1548s
+  [jumpsuit_sleeveless] batch 2640/3024  1560s
+  [jumpsuit_sleeveless] batch 2660/3024  1571s
+  [jumpsuit_sleeveless] batch 2680/3024  1583s
+  [jumpsuit_sleeveless] batch 2700/3024  1594s
+  [jumpsuit_sleeveless] batch 2720/3024  1606s
+  [jumpsuit_sleeveless] batch 2740/3024  1617s
+  [jumpsuit_sleeveless] batch 2760/3024  1628s
+  [jumpsuit_sleeveless] batch 2780/3024  1640s
+  [jumpsuit_sleeveless] batch 2800/3024  1651s
+  [jumpsuit_sleeveless] batch 2820/3024  1663s
+  [jumpsuit_sleeveless] batch 2840/3024  1674s
+  [jumpsuit_sleeveless] batch 2860/3024  1686s
+  [jumpsuit_sleeveless] batch 2880/3024  1697s
+  [jumpsuit_sleeveless] batch 2900/3024  1709s
+  [jumpsuit_sleeveless] batch 2920/3024  1721s
+  [jumpsuit_sleeveless] batch 2940/3024  1732s
+  [jumpsuit_sleeveless] batch 2960/3024  1744s
+  [jumpsuit_sleeveless] batch 2980/3024  1755s
+  [jumpsuit_sleeveless] batch 3000/3024  1767s
+  saved qualitative: jumpsuit_sleeveless_ZZLEPG37AG (jumpsuit_sleeveless) shape_proxy=4.04
+  [jumpsuit_sleeveless] batch 3020/3024  1778s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+--- jumpsuit_sleeveless: 0.9428323412698413 panels, 0.9835276120199413 edges, shape 3.5607812669739207, trans 0.6434601170759865  [1782s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_pants_straight_sides.json
+progress 40000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=161
+progress 44000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=993
+progress 45000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1417
+progress 46000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1745
+progress 47000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1977
+progress 50000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2769
+progress 73000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4025
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 4128
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_pants_straight_sides.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee + pants_straight_sides: 86 garments, 4128 datapoints, 516 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: tee_087OM9VT0N_pants_straight_sides_TUL6ZDALPZ (tee + pants_straight_sides) shape_proxy=4.24
+  [tee + pants_straight_sides] batch 20/516  53s
+  [tee + pants_straight_sides] batch 40/516  66s
+  [tee + pants_straight_sides] batch 60/516  80s
+  [tee + pants_straight_sides] batch 80/516  93s
+  [tee + pants_straight_sides] batch 100/516  106s
+  [tee + pants_straight_sides] batch 120/516  119s
+  [tee + pants_straight_sides] batch 140/516  132s
+  [tee + pants_straight_sides] batch 160/516  145s
+  [tee + pants_straight_sides] batch 180/516  158s
+  [tee + pants_straight_sides] batch 200/516  171s
+  [tee + pants_straight_sides] batch 220/516  183s
+  [tee + pants_straight_sides] batch 240/516  196s
+  saved qualitative: tee_LI4O0BDUQR_pants_straight_sides_RV15YMNJDC (tee + pants_straight_sides) shape_proxy=4.18
+  [tee + pants_straight_sides] batch 260/516  210s
+  [tee + pants_straight_sides] batch 280/516  223s
+  [tee + pants_straight_sides] batch 300/516  236s
+  [tee + pants_straight_sides] batch 320/516  249s
+  [tee + pants_straight_sides] batch 340/516  262s
+  [tee + pants_straight_sides] batch 360/516  275s
+  [tee + pants_straight_sides] batch 380/516  288s
+  [tee + pants_straight_sides] batch 400/516  301s
+  [tee + pants_straight_sides] batch 420/516  314s
+  [tee + pants_straight_sides] batch 440/516  327s
+  [tee + pants_straight_sides] batch 460/516  340s
+  [tee + pants_straight_sides] batch 480/516  353s
+  [tee + pants_straight_sides] batch 500/516  365s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+  saved qualitative: tee_ZTQGNMYH2M_pants_straight_sides_UNECE245N2 (tee + pants_straight_sides) shape_proxy=4.38
+--- tee + pants_straight_sides: 0.9789244186046512 panels, 0.9987403098926988 edges, shape 3.234144924453987, trans 0.7828039927769077  [377s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_skirt.json
+progress 42000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1393
+progress 43000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2201
+progress 49000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5081
+progress 70000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5873
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 7536
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_skirt.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee + skirt: 157 garments, 7536 datapoints, 942 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: tee_0674ORC8K1_skirt_8_panels_ZEXDU6SRW3 (tee + skirt) shape_proxy=5.91
+  [tee + skirt] batch 20/942  54s
+  [tee + skirt] batch 40/942  68s
+  [tee + skirt] batch 60/942  82s
+  [tee + skirt] batch 80/942  96s
+  [tee + skirt] batch 100/942  111s
+  [tee + skirt] batch 120/942  126s
+  [tee + skirt] batch 140/942  140s
+  [tee + skirt] batch 160/942  153s
+  [tee + skirt] batch 180/942  168s
+  [tee + skirt] batch 200/942  182s
+  [tee + skirt] batch 220/942  196s
+  [tee + skirt] batch 240/942  210s
+  [tee + skirt] batch 260/942  223s
+  [tee + skirt] batch 280/942  236s
+  [tee + skirt] batch 300/942  250s
+  [tee + skirt] batch 320/942  263s
+  [tee + skirt] batch 340/942  276s
+  [tee + skirt] batch 360/942  289s
+  [tee + skirt] batch 380/942  303s
+  [tee + skirt] batch 400/942  316s
+  [tee + skirt] batch 420/942  330s
+  [tee + skirt] batch 440/942  343s
+  [tee + skirt] batch 460/942  356s
+  saved qualitative: tee_IPG5DSOWHO_skirt_8_panels_TP1TI16RIP (tee + skirt) shape_proxy=5.72
+  [tee + skirt] batch 480/942  371s
+  [tee + skirt] batch 500/942  385s
+  [tee + skirt] batch 520/942  399s
+  [tee + skirt] batch 540/942  414s
+  [tee + skirt] batch 560/942  428s
+  [tee + skirt] batch 580/942  442s
+  [tee + skirt] batch 600/942  455s
+  [tee + skirt] batch 620/942  468s
+  [tee + skirt] batch 640/942  481s
+  [tee + skirt] batch 660/942  495s
+  [tee + skirt] batch 680/942  507s
+  [tee + skirt] batch 700/942  519s
+  [tee + skirt] batch 720/942  534s
+  [tee + skirt] batch 740/942  547s
+  [tee + skirt] batch 760/942  561s
+  [tee + skirt] batch 780/942  575s
+  [tee + skirt] batch 800/942  589s
+  [tee + skirt] batch 820/942  604s
+  [tee + skirt] batch 840/942  617s
+  [tee + skirt] batch 860/942  632s
+  [tee + skirt] batch 880/942  645s
+  [tee + skirt] batch 900/942  659s
+  [tee + skirt] batch 920/942  672s
+  saved qualitative: tee_ZSFO40E9TO_skirt_4_panels_3KC7ZI21KU (tee + skirt) shape_proxy=4.72
+  [tee + skirt] batch 940/942  686s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+--- tee + skirt: 0.9002123142250531 panels, 0.9758705853972972 edges, shape 3.157900301514158, trans 0.9669502323252127  [689s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_wb_pants_straight.json
+progress 41000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=249
+progress 48000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1633
+progress 71000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2457
+progress 72000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2641
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 2880
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_wb_pants_straight.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee + wb_pants_straight: 60 garments, 2880 datapoints, 360 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: tee_1I8WXUF2ZY_wb_pants_straight_TFZBVTEV6A (tee + wb_pants_straight) shape_proxy=4.69
+  [tee + wb_pants_straight] batch 20/360  53s
+  [tee + wb_pants_straight] batch 40/360  67s
+  [tee + wb_pants_straight] batch 60/360  80s
+  [tee + wb_pants_straight] batch 80/360  94s
+  [tee + wb_pants_straight] batch 100/360  108s
+  [tee + wb_pants_straight] batch 120/360  122s
+  [tee + wb_pants_straight] batch 140/360  136s
+  [tee + wb_pants_straight] batch 160/360  150s
+  [tee + wb_pants_straight] batch 180/360  164s
+  saved qualitative: tee_K9DDMNTOPR_wb_pants_straight_VDY2J9Z3JW (tee + wb_pants_straight) shape_proxy=4.86
+  [tee + wb_pants_straight] batch 200/360  178s
+  [tee + wb_pants_straight] batch 220/360  192s
+  [tee + wb_pants_straight] batch 240/360  206s
+  [tee + wb_pants_straight] batch 260/360  220s
+  [tee + wb_pants_straight] batch 280/360  234s
+  [tee + wb_pants_straight] batch 300/360  247s
+  [tee + wb_pants_straight] batch 320/360  261s
+  [tee + wb_pants_straight] batch 340/360  275s
+  saved qualitative: tee_ZTTJ77Q52S_wb_pants_straight_YOZRQ4B9SR (tee + wb_pants_straight) shape_proxy=4.75
+  [tee + wb_pants_straight] batch 360/360  289s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+--- tee + wb_pants_straight: 0.8805555555555555 panels, 0.9755787058009042 edges, shape 3.162766980462604, trans 1.2133323354853525  [290s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_pants_straight_sides.json
+progress 52000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=257
+progress 58000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1457
+progress 62000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2385
+progress 65000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2937
+progress 66000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3265
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 4224
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_pants_straight_sides.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee_sleeveless + pants_straight_sides: 88 garments, 4224 datapoints, 528 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  WARNING qualitative failed for tee_sleeveless_08WJJFOTHP_pants_straight_sides_ZTS5U8X667: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_08WJJFOTHP_pants_straight_sides_ZTS5U8X667\\-0050_0_30\\tee_sleeveless_08WJJFOTHP_pants_straight_sides_ZTS5U8X667_-0050_0_30\\tee_sleeveless_08WJJFOTHP_pants_straight_sides_ZTS5U8X667_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + pants_straight_sides] batch 20/528  50s
+  [tee_sleeveless + pants_straight_sides] batch 40/528  61s
+  [tee_sleeveless + pants_straight_sides] batch 60/528  72s
+  [tee_sleeveless + pants_straight_sides] batch 80/528  83s
+  [tee_sleeveless + pants_straight_sides] batch 100/528  94s
+  [tee_sleeveless + pants_straight_sides] batch 120/528  105s
+  [tee_sleeveless + pants_straight_sides] batch 140/528  116s
+  [tee_sleeveless + pants_straight_sides] batch 160/528  127s
+  [tee_sleeveless + pants_straight_sides] batch 180/528  139s
+  [tee_sleeveless + pants_straight_sides] batch 200/528  150s
+  [tee_sleeveless + pants_straight_sides] batch 220/528  161s
+  [tee_sleeveless + pants_straight_sides] batch 240/528  172s
+  [tee_sleeveless + pants_straight_sides] batch 260/528  183s
+  WARNING qualitative failed for tee_sleeveless_NVSUA736Z2_pants_straight_sides_IRYDO49E6T: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_NVSUA736Z2_pants_straight_sides_IRYDO49E6T\\-0050_0_30\\tee_sleeveless_NVSUA736Z2_pants_straight_sides_IRYDO49E6T_-0050_0_30\\tee_sleeveless_NVSUA736Z2_pants_straight_sides_IRYDO49E6T_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + pants_straight_sides] batch 280/528  194s
+  [tee_sleeveless + pants_straight_sides] batch 300/528  206s
+  [tee_sleeveless + pants_straight_sides] batch 320/528  217s
+  [tee_sleeveless + pants_straight_sides] batch 340/528  228s
+  [tee_sleeveless + pants_straight_sides] batch 360/528  239s
+  [tee_sleeveless + pants_straight_sides] batch 380/528  250s
+  [tee_sleeveless + pants_straight_sides] batch 400/528  261s
+  [tee_sleeveless + pants_straight_sides] batch 420/528  272s
+  [tee_sleeveless + pants_straight_sides] batch 440/528  283s
+  [tee_sleeveless + pants_straight_sides] batch 460/528  295s
+  [tee_sleeveless + pants_straight_sides] batch 480/528  306s
+  [tee_sleeveless + pants_straight_sides] batch 500/528  317s
+  [tee_sleeveless + pants_straight_sides] batch 520/528  329s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+  WARNING qualitative failed for tee_sleeveless_ZXQJATQ1XY_pants_straight_sides_UGMSCEO1TO: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_ZXQJATQ1XY_pants_straight_sides_UGMSCEO1TO\\-0050_0_30\\tee_sleeveless_ZXQJATQ1XY_pants_straight_sides_UGMSCEO1TO_-0050_0_30\\tee_sleeveless_ZXQJATQ1XY_pants_straight_sides_UGMSCEO1TO_-0050_0_30_pred_pattern.svg'
+--- tee_sleeveless + pants_straight_sides: 0.8349905303030303 panels, 0.9906881312190583 edges, shape 4.158405433098475, trans 1.5246235127419685  [334s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_skirt.json
+progress 51000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=361
+progress 53000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1641
+progress 56000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3441
+progress 57000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4057
+progress 59000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5241
+progress 60000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5617
+progress 61000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6329
+progress 63000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7321
+progress 64000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7985
+progress 67000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9977
+progress 68000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10497
+progress 69000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10969
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 11328
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_skirt.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee_sleeveless + skirt: 236 garments, 11328 datapoints, 1416 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  WARNING qualitative failed for tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT\\-0050_0_30\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT_-0050_0_30\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + skirt] batch 20/1416  52s
+  [tee_sleeveless + skirt] batch 40/1416  64s
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+GarmentDetrDataset::Info::Collecting all datasets (no sub-folders) to use
+GarmentDetrDataset::Info::Total valid datanames is 81936
+GarmentDetrDataset::Info::Storing datapoints ground_truth info in memory
+255
+No Test set, Stop
+RealisticDatasetDetrWrapper::Loading data split from data_configs/eval_split_full.json
+progress 0, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1
+progress 1000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1001
+progress 2000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2001
+progress 3000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3001
+progress 4000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4001
+progress 5000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5001
+progress 6000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6001
+progress 7000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7001
+progress 8000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=8001
+progress 9000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9001
+progress 10000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10001
+progress 11000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=11001
+progress 12000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=12001
+progress 13000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=13001
+progress 14000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=14001
+progress 15000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=15001
+progress 16000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=16001
+progress 17000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=17001
+progress 18000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=18001
+progress 19000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=19001
+progress 20000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=20001
+progress 21000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=21001
+progress 22000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=22001
+progress 23000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=23001
+progress 24000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=24001
+progress 25000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=25001
+progress 26000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=26001
+progress 27000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=27001
+progress 28000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=28001
+progress 29000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=29001
+progress 30000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=30001
+progress 31000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=31001
+progress 32000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=32001
+progress 33000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=33001
+progress 34000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=34001
+progress 35000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=35001
+progress 36000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=36001
+progress 37000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=37001
+progress 38000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=38001
+progress 39000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=39001
+progress 40000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=40001
+progress 41000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=41001
+progress 42000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=42001
+progress 43000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=43001
+progress 44000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=44001
+progress 45000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=45001
+progress 46000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=46001
+progress 47000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=47001
+progress 48000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=48001
+progress 49000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=49001
+progress 50000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=50001
+progress 51000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=51001
+progress 52000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=52001
+progress 53000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=53001
+progress 54000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=54001
+progress 55000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=55001
+progress 56000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=56001
+progress 57000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=57001
+progress 58000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=58001
+progress 59000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=59001
+progress 60000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=60001
+progress 61000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=61001
+progress 62000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=62001
+progress 63000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=63001
+progress 64000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=64001
+progress 65000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=65001
+progress 66000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=66001
+progress 67000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=67001
+progress 68000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=68001
+progress 69000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=69001
+progress 70000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=70001
+progress 71000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=71001
+progress 72000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=72001
+progress 73000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=73001
+progress 74000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=74001
+progress 75000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=75001
+progress 76000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=76001
+progress 77000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=77001
+progress 78000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=78001
+progress 79000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=79001
+progress 80000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=80001
+progress 81000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=81001
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 81936
+RealisticDatasetDetrWrapper:: Load Dataset split: data_configs/eval_split_full.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+qualitative targets: 27 garments
+resuming, already done: ['dress_sleeveless', 'jumpsuit_sleeveless', 'tee + pants_straight_sides', 'tee + skirt', 'tee + wb_pants_straight', 'tee_sleeveless + pants_straight_sides']
+[skip] dress_sleeveless (already in outputs/eval_full_v2_byfamily.json)
+[skip] jumpsuit_sleeveless (already in outputs/eval_full_v2_byfamily.json)
+[skip] tee + pants_straight_sides (already in outputs/eval_full_v2_byfamily.json)
+[skip] tee + skirt (already in outputs/eval_full_v2_byfamily.json)
+[skip] tee + wb_pants_straight (already in outputs/eval_full_v2_byfamily.json)
+[skip] tee_sleeveless + pants_straight_sides (already in outputs/eval_full_v2_byfamily.json)
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_skirt.json
+progress 51000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=361
+progress 53000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1641
+progress 56000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3441
+progress 57000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4057
+progress 59000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5241
+progress 60000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5617
+progress 61000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6329
+progress 63000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7321
+progress 64000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7985
+progress 67000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9977
+progress 68000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10497
+progress 69000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10969
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 11328
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_skirt.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee_sleeveless + skirt: 236 garments, 11328 datapoints, 1416 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  WARNING qualitative failed for tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT\\-0050_0_30\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT_-0050_0_30\\tee_sleeveless_14KYR053HQ_skirt_2_panels_IYS0MSSIZT_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + skirt] batch 20/1416  56s
+  [tee_sleeveless + skirt] batch 40/1416  68s
+  [tee_sleeveless + skirt] batch 60/1416  81s
+  [tee_sleeveless + skirt] batch 80/1416  93s
+  [tee_sleeveless + skirt] batch 100/1416  104s
+  [tee_sleeveless + skirt] batch 120/1416  117s
+  [tee_sleeveless + skirt] batch 140/1416  129s
+  [tee_sleeveless + skirt] batch 160/1416  142s
+  [tee_sleeveless + skirt] batch 180/1416  154s
+  [tee_sleeveless + skirt] batch 200/1416  166s
+  [tee_sleeveless + skirt] batch 220/1416  178s
+  [tee_sleeveless + skirt] batch 240/1416  189s
+  [tee_sleeveless + skirt] batch 260/1416  201s
+  [tee_sleeveless + skirt] batch 280/1416  214s
+  [tee_sleeveless + skirt] batch 300/1416  225s
+  [tee_sleeveless + skirt] batch 320/1416  236s
+  [tee_sleeveless + skirt] batch 340/1416  247s
+  [tee_sleeveless + skirt] batch 360/1416  259s
+  [tee_sleeveless + skirt] batch 380/1416  271s
+  [tee_sleeveless + skirt] batch 400/1416  283s
+  [tee_sleeveless + skirt] batch 420/1416  294s
+  [tee_sleeveless + skirt] batch 440/1416  306s
+  [tee_sleeveless + skirt] batch 460/1416  318s
+  [tee_sleeveless + skirt] batch 480/1416  328s
+  [tee_sleeveless + skirt] batch 500/1416  340s
+  [tee_sleeveless + skirt] batch 520/1416  351s
+  [tee_sleeveless + skirt] batch 540/1416  363s
+  [tee_sleeveless + skirt] batch 560/1416  373s
+  [tee_sleeveless + skirt] batch 580/1416  384s
+  [tee_sleeveless + skirt] batch 600/1416  395s
+  [tee_sleeveless + skirt] batch 620/1416  407s
+  [tee_sleeveless + skirt] batch 640/1416  419s
+  [tee_sleeveless + skirt] batch 660/1416  432s
+  [tee_sleeveless + skirt] batch 680/1416  443s
+  [tee_sleeveless + skirt] batch 700/1416  456s
+  WARNING qualitative failed for tee_sleeveless_MQO2MWDKCU_skirt_8_panels_RV08M39LKT: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_MQO2MWDKCU_skirt_8_panels_RV08M39LKT\\-0050_0_30\\tee_sleeveless_MQO2MWDKCU_skirt_8_panels_RV08M39LKT_-0050_0_30\\tee_sleeveless_MQO2MWDKCU_skirt_8_panels_RV08M39LKT_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + skirt] batch 720/1416  468s
+  [tee_sleeveless + skirt] batch 740/1416  481s
+  [tee_sleeveless + skirt] batch 760/1416  493s
+  [tee_sleeveless + skirt] batch 780/1416  505s
+  [tee_sleeveless + skirt] batch 800/1416  518s
+  [tee_sleeveless + skirt] batch 820/1416  529s
+  [tee_sleeveless + skirt] batch 840/1416  540s
+  [tee_sleeveless + skirt] batch 860/1416  551s
+  [tee_sleeveless + skirt] batch 880/1416  565s
+  [tee_sleeveless + skirt] batch 900/1416  578s
+  [tee_sleeveless + skirt] batch 920/1416  590s
+  [tee_sleeveless + skirt] batch 940/1416  604s
+  [tee_sleeveless + skirt] batch 960/1416  615s
+  [tee_sleeveless + skirt] batch 980/1416  628s
+  [tee_sleeveless + skirt] batch 1000/1416  641s
+  [tee_sleeveless + skirt] batch 1020/1416  653s
+  [tee_sleeveless + skirt] batch 1040/1416  665s
+  [tee_sleeveless + skirt] batch 1060/1416  677s
+  [tee_sleeveless + skirt] batch 1080/1416  690s
+  [tee_sleeveless + skirt] batch 1100/1416  702s
+  [tee_sleeveless + skirt] batch 1120/1416  714s
+  [tee_sleeveless + skirt] batch 1140/1416  726s
+  [tee_sleeveless + skirt] batch 1160/1416  738s
+  [tee_sleeveless + skirt] batch 1180/1416  751s
+  [tee_sleeveless + skirt] batch 1200/1416  763s
+  [tee_sleeveless + skirt] batch 1220/1416  774s
+  [tee_sleeveless + skirt] batch 1240/1416  788s
+  [tee_sleeveless + skirt] batch 1260/1416  801s
+  [tee_sleeveless + skirt] batch 1280/1416  812s
+  [tee_sleeveless + skirt] batch 1300/1416  824s
+  [tee_sleeveless + skirt] batch 1320/1416  836s
+  [tee_sleeveless + skirt] batch 1340/1416  848s
+  [tee_sleeveless + skirt] batch 1360/1416  858s
+  [tee_sleeveless + skirt] batch 1380/1416  870s
+  [tee_sleeveless + skirt] batch 1400/1416  881s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+  WARNING qualitative failed for tee_sleeveless_ZUHPF2NOGP_skirt_2_panels_7IUAMCUMPK: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_ZUHPF2NOGP_skirt_2_panels_7IUAMCUMPK\\-0050_0_30\\tee_sleeveless_ZUHPF2NOGP_skirt_2_panels_7IUAMCUMPK_-0050_0_30\\tee_sleeveless_ZUHPF2NOGP_skirt_2_panels_7IUAMCUMPK_-0050_0_30_pred_pattern.svg'
+--- tee_sleeveless + skirt: 0.8167372881355932 panels, 0.9689957035631783 edges, shape 3.6998180853950102, trans 1.4249572666351404  [892s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_wb_pants_straight.json
+progress 54000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=625
+progress 55000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=809
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 3648
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_sleeveless_wb_pants_straight.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee_sleeveless + wb_pants_straight: 76 garments, 3648 datapoints, 456 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  WARNING qualitative failed for tee_sleeveless_1XRMW9B2RT_wb_pants_straight_S01MAT2RG4: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_1XRMW9B2RT_wb_pants_straight_S01MAT2RG4\\-0050_0_30\\tee_sleeveless_1XRMW9B2RT_wb_pants_straight_S01MAT2RG4_-0050_0_30\\tee_sleeveless_1XRMW9B2RT_wb_pants_straight_S01MAT2RG4_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + wb_pants_straight] batch 20/456  55s
+  [tee_sleeveless + wb_pants_straight] batch 40/456  67s
+  [tee_sleeveless + wb_pants_straight] batch 60/456  79s
+  [tee_sleeveless + wb_pants_straight] batch 80/456  91s
+  [tee_sleeveless + wb_pants_straight] batch 100/456  103s
+  [tee_sleeveless + wb_pants_straight] batch 120/456  116s
+  [tee_sleeveless + wb_pants_straight] batch 140/456  128s
+  [tee_sleeveless + wb_pants_straight] batch 160/456  140s
+  [tee_sleeveless + wb_pants_straight] batch 180/456  152s
+  [tee_sleeveless + wb_pants_straight] batch 200/456  165s
+  [tee_sleeveless + wb_pants_straight] batch 220/456  177s
+  WARNING qualitative failed for tee_sleeveless_MAV7X7WXFB_wb_pants_straight_TGUEPBZP3P: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_MAV7X7WXFB_wb_pants_straight_TGUEPBZP3P\\-0050_0_30\\tee_sleeveless_MAV7X7WXFB_wb_pants_straight_TGUEPBZP3P_-0050_0_30\\tee_sleeveless_MAV7X7WXFB_wb_pants_straight_TGUEPBZP3P_-0050_0_30_pred_pattern.svg'
+  [tee_sleeveless + wb_pants_straight] batch 240/456  189s
+  [tee_sleeveless + wb_pants_straight] batch 260/456  201s
+  [tee_sleeveless + wb_pants_straight] batch 280/456  214s
+  [tee_sleeveless + wb_pants_straight] batch 300/456  226s
+  [tee_sleeveless + wb_pants_straight] batch 320/456  238s
+  [tee_sleeveless + wb_pants_straight] batch 340/456  250s
+  [tee_sleeveless + wb_pants_straight] batch 360/456  263s
+  [tee_sleeveless + wb_pants_straight] batch 380/456  275s
+  [tee_sleeveless + wb_pants_straight] batch 400/456  287s
+  [tee_sleeveless + wb_pants_straight] batch 420/456  299s
+  [tee_sleeveless + wb_pants_straight] batch 440/456  311s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+  WARNING qualitative failed for tee_sleeveless_ZLQ961FGD2_wb_pants_straight_Y30ET5ZZV5: [Errno 2] No such file or directory: 'C:\\Users\\Administrator\\Desktop\\sw\\sewformer\\Sewformer\\outputs/qual\\tee_sleeveless_ZLQ961FGD2_wb_pants_straight_Y30ET5ZZV5\\-0050_0_30\\tee_sleeveless_ZLQ961FGD2_wb_pants_straight_Y30ET5ZZV5_-0050_0_30\\tee_sleeveless_ZLQ961FGD2_wb_pants_straight_Y30ET5ZZV5_-0050_0_30_pred_pattern.svg'
+--- tee_sleeveless + wb_pants_straight: 0.7151864035087719 panels, 0.9329427083333334 edges, shape 4.780973356282502, trans 2.204589992892324  [322s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\wb_dress_sleeveless.json
+progress 74000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=705
+progress 75000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1705
+progress 76000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2705
+progress 77000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3705
+progress 78000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4705
+progress 79000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5705
+progress 80000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6705
+progress 81000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7705
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 8640
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\wb_dress_sleeveless.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family wb_dress_sleeveless: 180 garments, 8640 datapoints, 1080 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+  saved qualitative: wb_dress_sleeveless_02NGC32SPP (wb_dress_sleeveless) shape_proxy=4.33
+  [wb_dress_sleeveless] batch 20/1080  53s
+  [wb_dress_sleeveless] batch 40/1080  64s
+  [wb_dress_sleeveless] batch 60/1080  76s
+  [wb_dress_sleeveless] batch 80/1080  88s
+  [wb_dress_sleeveless] batch 100/1080  99s
+  [wb_dress_sleeveless] batch 120/1080  110s
+  [wb_dress_sleeveless] batch 140/1080  121s
+  [wb_dress_sleeveless] batch 160/1080  132s
+  [wb_dress_sleeveless] batch 180/1080  143s
+  [wb_dress_sleeveless] batch 200/1080  154s
+  [wb_dress_sleeveless] batch 220/1080  166s
+  [wb_dress_sleeveless] batch 240/1080  177s
+  [wb_dress_sleeveless] batch 260/1080  188s
+  [wb_dress_sleeveless] batch 280/1080  199s
+  [wb_dress_sleeveless] batch 300/1080  210s
+  [wb_dress_sleeveless] batch 320/1080  221s
+  [wb_dress_sleeveless] batch 340/1080  232s
+  [wb_dress_sleeveless] batch 360/1080  243s
+  [wb_dress_sleeveless] batch 380/1080  255s
+  [wb_dress_sleeveless] batch 400/1080  266s
+  [wb_dress_sleeveless] batch 420/1080  277s
+  [wb_dress_sleeveless] batch 440/1080  288s
+  [wb_dress_sleeveless] batch 460/1080  299s
+  [wb_dress_sleeveless] batch 480/1080  311s
+  [wb_dress_sleeveless] batch 500/1080  322s
+  [wb_dress_sleeveless] batch 520/1080  333s
+  [wb_dress_sleeveless] batch 540/1080  344s
+  saved qualitative: wb_dress_sleeveless_NBI0XCKSGK (wb_dress_sleeveless) shape_proxy=4.53
+  [wb_dress_sleeveless] batch 560/1080  355s
+  [wb_dress_sleeveless] batch 580/1080  366s
+  [wb_dress_sleeveless] batch 600/1080  377s
+  [wb_dress_sleeveless] batch 620/1080  389s
+  [wb_dress_sleeveless] batch 640/1080  400s
+  [wb_dress_sleeveless] batch 660/1080  411s
+  [wb_dress_sleeveless] batch 680/1080  422s
+  [wb_dress_sleeveless] batch 700/1080  433s
+  [wb_dress_sleeveless] batch 720/1080  444s
+  [wb_dress_sleeveless] batch 740/1080  455s
+  [wb_dress_sleeveless] batch 760/1080  466s
+  [wb_dress_sleeveless] batch 780/1080  478s
+  [wb_dress_sleeveless] batch 800/1080  489s
+  [wb_dress_sleeveless] batch 820/1080  500s
+  [wb_dress_sleeveless] batch 840/1080  511s
+  [wb_dress_sleeveless] batch 860/1080  523s
+  [wb_dress_sleeveless] batch 880/1080  534s
+  [wb_dress_sleeveless] batch 900/1080  545s
+  [wb_dress_sleeveless] batch 920/1080  556s
+  [wb_dress_sleeveless] batch 940/1080  568s
+  [wb_dress_sleeveless] batch 960/1080  579s
+  [wb_dress_sleeveless] batch 980/1080  590s
+  [wb_dress_sleeveless] batch 1000/1080  601s
+  [wb_dress_sleeveless] batch 1020/1080  613s
+  [wb_dress_sleeveless] batch 1040/1080  624s
+  [wb_dress_sleeveless] batch 1060/1080  635s
+  saved qualitative: wb_dress_sleeveless_ZXJD88A059 (wb_dress_sleeveless) shape_proxy=4.51
+  [wb_dress_sleeveless] batch 1080/1080  646s
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+--- wb_dress_sleeveless: 0.9488425925925926 panels, 0.9793788582086563 edges, shape 3.0207132591141597, trans 0.6382182238761474  [648s]
+checkpoint -> outputs/eval_full_v2_byfamily.json
+ALL DONE

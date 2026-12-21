@@ -1,0 +1,510 @@
+% !TEX program = pdflatex
+% Stage 2 Mid-term Progress Report
+\documentclass[acmlarge,nonacm]{acmart}
+
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+
+% Table column types used for content layout only.
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Q}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcommand{\thd}[1]{\textbf{#1}}
+\newcommand{\tabfont}{\footnotesize\setlength{\tabcolsep}{4pt}}
+\newcommand{\tabfontsmall}{\small\setlength{\tabcolsep}{5pt}}
+\renewcommand{\arraystretch}{1.18}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\setlength{\emergencystretch}{1.2em}
+
+\begin{document}
+
+
+% Draft heading: no separate cover page or table of contents
+\title{Reconstructing Sewing Patterns from Three Input Modalities}
+\subtitle{A Unified Evaluation of NeuralTailor, Panelformer and Sewformer}
+\author{[Author]}
+\maketitle
+
+% ================================================================ EXECUTIVE SUMMARY
+\section*{Executive Summary}
+
+Stage 2 of this thesis asks one question: how can the three representative sewing-pattern reconstruction methods --- NeuralTailor (3D point cloud), Panelformer (single 2D garment image) and Sewformer (single RGB image) --- be evaluated within a shared framework while accounting for differences in data and evaluation protocols? At the mid-term point, all three M0 sub-items are complete, while M1, M2 and M3 remain in progress. On a usable subset of SewFactory (1,707 garments, 81,936 rendered samples) the official Sewformer model reproduces the reported numbers within 2.2\% on four of six metrics: 90.61\% panel-count accuracy, 97.93\% edge-count accuracy, 96.12\% stitch F1 and 3.63\,cm panel-shape $L_2$; rotation $L_2$ is 5.73\% above the paper and translation $L_2$ 31.18\% above it (0.909 vs.\ 0.693\,cm). Re-running the evaluation family by family locates the translation gap: the 1,004 single garments reproduce the paper (0.62\,cm, 10.7\% below), all six combination families are at or above 0.78\,cm, and the three families that combine a sleeveless T-shirt with a skirt, pants or wb pants (23.4\% of the samples) carry a translation $L_2$ of 1.42--2.20\,cm; without them the remaining 76.6\% of the samples give 0.699\,cm, $+0.88\%$ against the paper. NeuralTailor has been evaluated zero-shot across datasets on all 2,410 single-garment meshes across 10 types after the coordinate frame and scale were aligned: 23.45\% panel count and 57.80\% edge count. An oracle-alignment diagnostic performs \emph{worse} than the fixed canonical alignment, suggesting that coordinate alignment alone does not explain the gap; the difference is consistent with a pose-domain gap between T-pose training data and dynamic SewFactory renders. Because Panelformer's official repository contains no code and no weights, the paper's numbers are recorded as a literature reference only. An efficiency benchmark (45.96\,M against 1.84\,M parameters; 10.9 against 6.2\,ms per sample at batch size 8) and two qualitative comparison figures complete the evidence. The remaining weeks close the evaluation framework (M1), finalise the comparison table and the Panelformer conclusion (M2), and produce the experiments chapter draft (M3).
+\par
+
+
+% ================================================================ 1 BACKGROUND
+\section{Background and Objectives}
+
+\subsection{Research background}
+Sewing patterns are the fundamental intermediate representation behind virtual try-on, digital asset creation for film and games, and computer-aided fashion design. Since 2020, representative work has followed three input routes: NeuralTailor reconstructs patterns from 3D point clouds, Sewformer predicts them directly from a single RGB image, and Panelformer learns a parametric pattern space from a single 2D garment image. Each method reports its results on its own dataset and metric protocol, so there is still no systematic comparison of the three under a common dataset and common metrics. As a result, the practical question --- which input modality works better, and under which conditions --- has no verifiable answer.
+
+This thesis aims to address that gap by building a shared evaluation framework, evaluating the methods on SewFactory where their input requirements permit, and analysing their strengths, limitations and suitable application scenarios. Because the available implementations do not support a fully matched evaluation at this stage, the comparison also records the data and protocol differences for each result.
+
+\subsection{Stage objectives and evaluation design}
+The evaluation follows a two-track design (Figure~\ref{fig:design}). Track~A is reproduction verification: each method is checked against its original benchmark where an implementation and weights are available. Track~B is a shared evaluation framework on SewFactory, with NeuralTailor receiving a 2,000-point cloud sampled from the SewFactory mesh and Sewformer (and Panelformer, if its implementation becomes available) receiving SewFactory renders. The current results do not constitute a strict same-sample comparison: Sewformer is evaluated on the 1,707-garment rendered subset, while NeuralTailor is evaluated zero-shot on 2,410 single-garment meshes.
+
+\begin{figure}[htbp]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\footnotesize\sffamily,
+  box/.style={draw, align=center, inner sep=5pt, text width=4.6cm, minimum height=1.0cm},
+  track/.style={draw, align=center, inner sep=6pt, text width=6.95cm, minimum height=2.5cm},
+  arr/.style={-{Latex[length=2.4mm,width=1.8mm]}, draw}
+]
+\node[box] (nt) at (2.6,0) {\textbf{NeuralTailor}\\[1pt]3D point cloud};
+\node[box] (pf) at (8.1,0) {\textbf{Panelformer}\\[1pt]single 2D garment image};
+\node[box] (sf) at (13.6,0) {\textbf{Sewformer}\\[1pt]single RGB image};
+
+\node[track] (ta) at (3.9,-3.2) {\textbf{Track A $\cdot$ Reproduction verification}\\[2pt]Each method on its original benchmark: NeuralTailor on its 22.5k synthetic set, Sewformer on SewFactory, Panelformer recorded from the paper only};
+\node[track] (tb) at (12.3,-3.2) {\textbf{Track B $\cdot$ Unified comparison}\\[2pt]SewFactory fixed subset: 1,707 garments / 81,936 rendered samples; NeuralTailor zero-shot on all 2,410 single-garment meshes across 10 types; a balanced 200-mesh subset was used only for an initial diagnostic; shared metric family where available};
+
+\foreach \n in {nt,pf,sf} { \draw[arr] (\n.south) -- ++(0,-0.45); }
+\draw (2.6,-1.35) -- (13.6,-1.35);
+\draw[arr] (3.9,-1.35) -- (ta.north);
+\draw[arr] (12.3,-1.35) -- (tb.north);
+
+\node[draw, text width=14.9cm, align=center, inner sep=5pt] (out) at (8.1,-6.0) {\textbf{Stratified comparison:}\ \ in-distribution upper bound \quad$\vert$\quad zero-shot cross-domain \quad$\vert$\quad literature reference};
+
+\draw[arr] (ta.south) -- ++(0,-0.4) -| ([xshift=-3.5cm]out.north);
+\draw[arr] (tb.south) -- ++(0,-0.4) -| ([xshift=3.5cm]out.north);
+\end{tikzpicture}}
+\caption{Two-track evaluation design: original benchmarks verify each reproduction (Track~A), while Track~B applies a shared evaluation framework to method-specific SewFactory subsets and records remaining protocol differences.}
+\label{fig:design}
+\end{figure}
+
+The evaluation tracks a common metric family based on the reported protocols of NeuralTailor and Panelformer: topology is measured by panel-count and edge-count accuracy; geometry by panel-shape $L_2$ (cm), rotation $L_2$ and translation $L_2$ (cm); stitching by precision, recall and F1 of stitch edges where available; efficiency by inference time and model size. Metric availability and implementation differences are documented in Section~\ref{sec:framework}.
+
+Experiments run on a single RTX 5060 Ti (16\,GB, Blackwell \texttt{sm\_120}, CUDA 12.8 or newer). On the data side, the full SewFactory archive is 290\,GB (including 102\,GB of \texttt{simimages} shards), which exceeds the available disk. Only the main archive was downloaded, giving a usable subset of 1,707 garments and 81,936 rendered samples. Because the renders share file names with \texttt{simimages} and cover both camera heights and all 24 poses, keeping the renders satisfies the input needs of all three methods and saves about 102\,GB of storage.
+
+\subsection{Milestone status}
+Stage 2 is organised into four milestones, with M0 split into three sub-items. At the mid-term point the three M0 items are complete, while M1, M2 and M3 are in progress. M3 already includes the alignment diagnostic, a preliminary pose-domain analysis, the family-stratified attribution and the qualitative comparison figures; the average completion across the six tracked items is 77\% (Figure~\ref{fig:progress}, Table~\ref{tab:milestones}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=12.2cm, height=6.0cm, bar width=9pt,
+  xmin=0, xmax=114, xlabel={Completion (\%)},
+  ytick={1,...,6},
+  yticklabels={M0-1 Environment, M0-2 Data \& split, M0-3 Reproduction, M1 Evaluation framework, M2 Comparison, M3 Analysis},
+  y dir=reverse, enlarge y limits=0.11, clip=false,
+  axis lines=left, xmajorgrids, grid style={draw=black!20},
+  nodes near coords={\pgfmathprintnumber[fixed,precision=0]{\pgfplotspointmeta}\%},
+  nodes near coords style={font=\footnotesize\sffamily\bfseries, anchor=west, xshift=3pt}
+]
+\addplot[fill=white, draw=black, line width=0.5pt] coordinates {(100,1) (100,2) (100,3) (60,4) (60,5) (40,6)};
+\end{axis}
+\end{tikzpicture}
+\caption{Milestone completion at the mid-term point: M0 finished, M1 at 60\%, M2 at 60\%, M3 at 40\%; average across six tracked items: 77\%.}
+\label{fig:progress}
+\end{figure}
+
+\begin{table}[ht]
+\centering
+\tabfont
+\begin{tabular}{@{}L{2.2cm}L{3.1cm}L{1.95cm}L{3.55cm}L{3.75cm}@{}}
+\toprule
+\thd{Milestone} & \thd{Scope} & \thd{Status} & \thd{Exit gate} & \thd{Actual output} \\
+\midrule
+M0-1 Environment \& repositories & Environments, code, weights, end-to-end smoke run & Completed & At least one method runs end to end & Sewformer smoke and full runs passed; NeuralTailor reuses the base environment \\
+M0-2 Datasets \& split & Usable subset only; fixed split files & Completed & Data complete, split reproducible & 1,707 garments / 81,936 samples; 2,410 single-garment view for NeuralTailor \\
+M0-3 Reproduction alignment & Sewformer versus reported values, metric by metric & Completed & Classification metrics within 5\%; $L_2$ definition explained & Four of six metrics within 2.2\%; rotation +5.73\%, translation +31.18\% \\
+M1 Unified evaluation framework & Shared intermediate representation, metric notes, adapters, efficiency items & In progress (60\%) & One method reproduces paper-protocol metrics & Metric-code homology checked; efficiency benchmark measured (Table~\ref{tab:efficiency}); family-stratified evaluator and qualitative export in place; intermediate representation and metric note still to be written \\
+M2 Cross-dataset comparison & Three methods on one subset; stratified attribution; point-cloud ablation & In progress (60\%) & Main comparison table filled & NeuralTailor zero-shot on all 2,410 meshes done; Sewformer stratified over 9 families done and the translation gap attributed (Table~\ref{tab:families}); Panelformer blocked; point-cloud ablation pending \\
+M3 Analysis \& outputs & Quantitative and qualitative analysis; chapter draft & In progress (40\%) & Ready for Stage 3 writing & Pose-gap analysis, oracle diagnostic, stratified attribution and qualitative figures (Figures~\ref{fig:qualsf}--\ref{fig:qualnt}) done; chapter draft pending \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Total: 3 of 6 tracked items completed}} & \multicolumn{3}{@{}l}{Average completion across six tracked items: 77\%} \\
+\bottomrule
+\end{tabular}
+\caption{Stage-2 milestones, exit gates and actual outputs at the mid-term point (completion: M0 100\%, M1 60\%, M2 60\%, M3 40\%; average across the six tracked items: 77\%).}
+\label{tab:milestones}
+\end{table}
+
+% ================================================================ 2 PROGRESS
+\section{Progress and Results}
+\label{sec:progress}
+
+\subsection{Full reproduction of Sewformer}
+\label{sec:sewformer}
+
+The Sewformer reproduction reuses the base environment (PyTorch 2.11.0 with CUDA 12.8) and pulls the official repository and weights (Detr2d-V6 checkpoint, 550\,MB). Seven blocking issues on Windows with current dependencies had to be patched, among them a missing \texttt{is\_training} field in the test configuration, a constructor signature mismatch in the dataset class, \texttt{torch.load} requiring \texttt{weights\_only=False}, and an empty training split breaking the DataLoader. A split-generation tool and a standalone evaluation entry point were written to bypass the leftover debugger breakpoint and the NCCL backend used by the training script.
+
+The decisive fix concerned the metric protocol. The official evaluator requires \texttt{standardize\_data()} to be called on the wrapper after loading the split; without it the ground truth is unstandardised twice and the $L_2$ metrics explode by two to three orders of magnitude. The first full run showed normal classification metrics but impossible $L_2$ values, which led to this root cause. After the fix, a 60-garment smoke run (2,880 samples) matched the paper on all six metrics, and the full subset of 81,936 samples was evaluated (10,242 batches, batch size 8, 5,953\,s). Results are listed in Table~\ref{tab:sewformer} and Figure~\ref{fig:deviation}.
+
+\begin{table}[htbp]
+\centering
+\tabfontsmall
+\begin{tabular}{@{}L{3.6cm}Q{1.55cm}Q{1.95cm}Q{1.65cm}L{4.3cm}@{}}
+\toprule
+\thd{Metric} & \thd{Reported} & \thd{Reproduced (full)} & \thd{Rel.\ deviation} & \thd{Assessment} \\
+\midrule
+Panel-count accuracy & 88.70\% & 90.61\% & $+2.15\%$ & Same protocol, slightly above the paper \\
+Edge-count accuracy & 97.50\% & 97.93\% & $+0.44\%$ & Consistent \\
+Stitch F1 & 95.70\% & 96.12\% & $+0.44\%$ & Consistent \\
+Panel-shape $L_2$ (cm) & 3.57 & 3.63 & $+1.57\%$ & Definition verified to be identical \\
+Rotation $L_2$ & 0.0205 & 0.0217 & $+5.73\%$ & Normal fluctuation \\
+Translation $L_2$ (cm) & 0.693 & 0.909 & $+31.18\%$ & Only outlier; located by family (Table~\ref{tab:families}) \\
+\bottomrule
+\end{tabular}
+\caption{Sewformer reproduction versus reported values on the fixed evaluation subset (81,936 rendered samples from 1,707 garments).}
+\label{tab:sewformer}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: relative deviation $=$ reproduced value $/$ reported value $-1$. Reported values are those of Sewformer on the official SewFactory test split; the reproduction uses the fixed split \texttt{eval\_split\_full.json} and rendered images as input.}
+\par\endgroup
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar, bar width=22pt, bar shift=0pt, enlarge x limits=false,
+  width=15.2cm, height=6.6cm,
+  ymin=0, ymax=40, ytick={0,10,20,30,40}, ylabel={Relative deviation (\%)},
+  xmin=0.35, xmax=6.65, xtick={1,2,3,4,5,6},
+  xticklabels={Panels,Edges,Stitch F1,Shape L2,Rotation L2,Translation L2},
+  x tick label style={font=\footnotesize\sffamily},
+  axis lines=left, ymajorgrids, grid style={draw=black!20}, clip=false
+]
+\addplot[fill=white, draw=black, line width=0.6pt, nodes near coords={\pgfmathprintnumber[fixed,precision=2]{\pgfplotspointmeta}\%}, nodes near coords style={font=\footnotesize\sffamily\bfseries, yshift=1pt}]
+  coordinates {(1,2.15) (2,0.44) (3,0.44) (4,1.57) (5,5.73) (6,31.18)};
+\end{axis}
+\end{tikzpicture}
+\caption{Sewformer full reproduction: five of six metrics deviate by no more than 5.73\% from the paper, while translation $L_2$ deviates by 31.18\% (relative to reported values, \%).}
+\label{fig:deviation}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: deviation $=$ reproduced $/$ reported $-1$, unit \%; 1,707 garments / 81,936 samples.}
+\par\endgroup
+\end{figure}
+
+As Figure~\ref{fig:deviation} shows, five metrics stay within 5.73\%, which confirms that environment, weights and metric definitions are aligned. Translation $L_2$ is the only outlier at $+31.18\%$, and its absolute gap is 0.216\,cm. Three explanations are plausible: the reproduction feeds rendered images instead of the \texttt{simimages} used in the official evaluation, so pose and appearance distributions differ slightly; the evaluation set is a self-built subset rather than the official test split; and Sewformer was trained on SewFactory, so how close the subset is to the training distribution directly affects translation error. Section~\ref{sec:families} breaks the gap down by garment family, and the result is also kept as a limitation.
+
+\subsection{Where the translation deviation comes from: stratified by garment family}
+\label{sec:families}
+
+The $+31.18\%$ translation gap was the one reproduction item left open in Section~\ref{sec:sewformer}. To locate it, the same full evaluation was repeated family by family: an evaluator accumulates the numerator and denominator of every metric separately for each of the nine garment families of the split (three single-garment families and six combination families, Table~\ref{tab:families}). Recombining the family numerators and denominators reproduces the full-run values to better than $10^{-5}$ on all six metrics, so the stratification is exact, not an approximation. The per-family results are given in Table~\ref{tab:families}.
+
+\begin{table}[htbp]
+\centering
+\footnotesize\setlength{\tabcolsep}{2.4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}L{2.45cm}Q{0.82cm}Q{1.28cm}Q{0.86cm}Q{0.86cm}Q{1.1cm}Q{0.94cm}Q{0.92cm}Q{1.04cm}Q{1.02cm}@{}}
+\toprule
+\thd{Family} & \thd{Garm.} & \thd{Samples} & \thd{\makecell[r]{Panels\\(\%)}} & \thd{\makecell[r]{Edges\\(\%)}} & \thd{\makecell[r]{Stitch\\F1 (\%)}} & \thd{\makecell[r]{Shape\\$L_2$}} & \thd{\makecell[r]{Rot.\\$L_2$}} & \thd{\makecell[r]{Transl.\\$L_2$}} & \thd{\makecell[r]{Transl.\\$/0.693$}} \\
+\midrule
+jumpsuit              & 504 & 24,192 & 94.28 & 98.35 & 96.60 & 3.56 & 0.0117 & 0.64 & 0.93 \\
+dress                 & 320 & 15,360 & 94.30 & 98.51 & 97.32 & 4.02 & 0.0154 & 0.57 & 0.82 \\
+tee\_sl + skirt & 236 & 11,328 & 81.67 & 96.90 & 92.57 & 3.70 & 0.0402 & 1.42 & 2.06 \\
+wb\_dress             & 180 &  8,640 & 94.88 & 97.94 & 97.03 & 3.02 & 0.0199 & 0.64 & 0.92 \\
+tee + skirt           & 157 &  7,536 & 90.02 & 97.59 & 96.21 & 3.16 & 0.0305 & 0.97 & 1.40 \\
+tee\_sl + pants &  88 &  4,224 & 83.50 & 99.07 & 95.92 & 4.16 & 0.0279 & 1.52 & 2.20 \\
+tee + pants           &  86 &  4,128 & 97.89 & 99.87 & 99.74 & 3.23 & 0.0083 & 0.78 & 1.13 \\
+tee\_sl + wb\_pants &  76 &  3,648 & 71.52 & 93.29 & 91.49 & 4.78 & 0.0511 & 2.20 & 3.18 \\
+tee + wb\_pants       &  60 &  2,880 & 88.06 & 97.56 & 97.72 & 3.16 & 0.0211 & 1.21 & 1.75 \\
+\midrule
+\textbf{Overall (full run)} & 1,707 & 81,936 & 90.61 & 97.93 & 96.12 & 3.63 & 0.0217 & 0.91 & 1.31 \\
+\bottomrule
+\end{tabular}
+\caption{Sewformer on the full subset, stratified by garment family (shape and translation $L_2$ in cm, rotation $L_2$ is dimensionless; the last column is translation $L_2$ divided by the reported 0.693\,cm). The three sleeveless-T-shirt combinations discussed in the text are tee\_sl + skirt, tee\_sl + pants and tee\_sl + wb\_pants.}
+\label{tab:families}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: family names abbreviate the SewFactory folder names (tee = T-shirt, tee\_sl = sleeveless T-shirt, wb\_ = the SewFactory \texttt{wb\_} templates, which add a pair of \texttt{wb\_front}/\texttt{wb\_back} panels); ``+'' denotes a combination garment of two sub-patterns. The overall row is recomputed from the family sums and equals the full-run result; source \texttt{outputs/eval\_full\_v2\_byfamily.json}.}
+\par\endgroup
+\end{table}
+
+Three observations follow from Table~\ref{tab:families}. (i) The single-garment families reproduce the paper: the sleeveless dress, the sleeveless jumpsuit and the wb sleeveless dress reach translation $L_2$ of 0.57, 0.64 and 0.64\,cm, all below the reported 0.693\,cm, with panel-count accuracy at 94.3--94.9\%. Over the 1,004 single garments (48,192 samples, 58.8\% of the subset) the weighted translation $L_2$ is 0.62\,cm, 10.7\% below the paper. (ii) All six combination families are at or above 0.78\,cm; over the 703 combination garments (33,744 samples, 41.2\%) the weighted translation $L_2$ is 1.32\,cm, more than twice the single-garment value. (iii) The gap is concentrated further still: in the three families that combine a sleeveless T-shirt with a skirt, pants or wb pants (400 garments, 19,200 samples, 23.4\%) translation $L_2$ is 1.42, 1.52 and 2.20\,cm and panel-count accuracy drops to 81.67\%, 83.50\% and 71.52\%. Removing exactly these three families the remaining 62,736 samples give translation $L_2 = 0.699$\,cm, $+0.88\%$ against the reported 0.693\,cm, with panel count 93.81\%, edge count 98.31\%, stitch F1 97.05\% and shape $L_2$ 3.51\,cm. The observed $+31.18\%$ deviation is concentrated in three combination templates rather than being distributed uniformly across the evaluation families.
+
+Two candidate explanations can be tested quantitatively. The magnitude of the ground-truth translations does not explain the pattern: the mean ground-truth translation of the three worst families (35.1, 30.1 and 25.9\,cm) is not larger than that of the remaining families (31--40\,cm), and across the nine families translation $L_2$ is negatively correlated with ground-truth translation magnitude (Pearson $r=-0.49$). What translation $L_2$ tracks instead is topology: its correlation with panel-count accuracy across families is $r=-0.97$ (Spearman $-0.87$), the family with the largest translation error being exactly the family with the lowest panel-count accuracy. This supports a plausible interpretation: in a combination garment the model outputs two sub-garments in one pass, and when the panel set of one sub-garment is wrong, the remaining predicted panels may be matched to the wrong ground-truth panels, inflating translation error. The strong association between panel-count accuracy and translation $L_2$ is consistent with topology errors contributing to the high translation error in the hardest combination templates, although the current analysis does not establish this mechanism causally. The two remaining confounders --- rendered images versus the \texttt{simimages} of the official evaluation, and the composition of this self-built subset relative to the official test split --- cannot be separated with the data at hand and stay on the limitation list; the family table nevertheless shows that the published value is matched to within 0.9\% on 76.6\% of the samples and tells any follow-up comparison where to look.
+
+\subsection{Zero-shot cross-dataset evaluation of NeuralTailor}
+\label{sec:nt}
+
+NeuralTailor takes a 3D point cloud and was trained on its own synthetic dataset of 22.5k garments. To evaluate it on SewFactory, single-garment specification, mesh and segmentation files were extracted from the combination-garment folders and hard-linked into a unified naming view, giving 10 garment types and 2,410 single-garment samples. All 2,410 single-garment samples are evaluated without re-training; each mesh is sampled at 2000 points and converted to NeuralTailor's input tensors: panel outlines, rotation quaternions, translations and panel classes (the 23-class table covers all 10 types). A balanced subset of 20 samples per type (200 in total) was evaluated first and gave 0.2958 panel count and 0.6080 edge count; the full view reported below gives 0.2345 and 0.5780, the difference coming from the type mix (jumpsuits with 504 samples dominate the sample-weighted mean).
+
+Cross-dataset evaluation first runs into coordinate-frame and scale conventions. SewFactory meshes use $x$ for front--back, $z$ for left--right and $y$ for height, whereas the training frame of NeuralTailor uses $x$ for left--right and $z$ for front--back, so a yaw about the height axis is required. Recovering the panel layout from the ground-truth 3D vertices showed further that the canonical origin sits on the body axis at waist height, about 100\,cm above the floor (the difference between mesh and panel maxima is $100 \pm 8$\,cm across all types). The aligned convention is therefore: yaw of 270$^\circ$, centroid-centring in the horizontal plane, and a $-100$\,cm shift along height. With centroid centring alone the panel-count accuracy is only 0.075--0.10 and edge count 0.22--0.23; after alignment they rise to 0.2345 and 0.5780 on the full view (0.2958 and 0.6080 on the balanced 200-sample subset; Table~\ref{tab:nt}, Figure~\ref{fig:nttypes}, Table~\ref{tab:diag}).
+
+\begin{table}[htbp]
+\centering
+\tabfont
+\begin{tabular}{@{}L{3.8cm}Q{0.85cm}Q{1.45cm}Q{1.45cm}Q{1.6cm}Q{1.3cm}Q{1.6cm}@{}}
+\toprule
+\thd{Garment type} & \thd{n} & \thd{Panel count} & \thd{Edge count} & \thd{\makecell[r]{Shape $L_2$\\ (cm)}} & \thd{\makecell[r]{Rot.\ $L_2$}} & \thd{\makecell[r]{Transl.\ $L_2$\\ (cm)}} \\
+\midrule
+dress\_sleeveless      & 320 & 0.2656 & 0.3633 & 22.48 & 0.2106 & 6.61 \\
+jumpsuit\_sleeveless   & 504 & 0.1131 & 0.6806 & 12.62 & 0.2210 & 7.77 \\
+pants\_straight\_sides & 174 & 0.1686 & 0.8352 & 11.61 & 0.1764 & 5.15 \\
+skirt\_2\_panels       & 134 & 0.2402 & 0.5637 & 21.25 & 0.1763 & 3.66 \\
+skirt\_4\_panels       & 112 & 0.2679 & 0.5670 & 17.50 & 0.1834 & 4.01 \\
+skirt\_8\_panels       & 147 & 0.2697 & 0.5650 & 17.69 & 0.2539 & 5.11 \\
+tee                    & 303 & 0.1917 & 0.3047 & 17.88 & 0.2976 & 15.10 \\
+tee\_sleeveless        & 400 & 0.3850 & 0.6712 & 11.97 & 0.1208 & 4.84 \\
+wb\_dress\_sleeveless  & 180 & 0.3043 & 0.6114 & 10.40 & 0.2120 & 6.84 \\
+wb\_pants\_straight    & 136 & 0.1838 & 0.7022 & 9.85  & 0.2007 & 6.07 \\
+\midrule
+\textbf{Overall (sample-weighted)} & 2410 & 0.2345 & 0.5780 & 15.10 & 0.2053 & 7.13 \\
+\bottomrule
+\end{tabular}
+\caption{NeuralTailor zero-shot cross-dataset evaluation on all SewFactory single-garment meshes (2,410 samples, 10 types; shape and translation $L_2$ are in cm, rotation $L_2$ is dimensionless; $n$ is the number of meshes per type).}
+\label{tab:nt}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: zero-shot, i.e.\ NeuralTailor was not trained or fine-tuned on SewFactory; alignment is yaw 270$^\circ$ + horizontal centroid + $-100$\,cm height shift; overall is the sample-weighted mean over the 2,410 meshes (the balanced 200-sample subset gives 0.2958 / 0.6080 / 14.86 / 0.2045 / 6.66); stitch metrics were not measured in this round; source \texttt{outputs/nt\_eval\_full\_y270.json}.}
+\par\endgroup
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=13.9cm, height=8.4cm, bar width=8pt,
+  xmin=0, xmax=1.02, xlabel={Edge-count accuracy},
+  ytick={1,...,10},
+  yticklabels={pants\_straight\_sides, wb\_pants\_straight, jumpsuit\_sleeveless, tee\_sleeveless, wb\_dress\_sleeveless, skirt\_4\_panels, skirt\_8\_panels, skirt\_2\_panels, dress\_sleeveless, tee},
+  y dir=reverse, enlarge y limits=0.07, clip=false,
+  axis lines=left, xmajorgrids, grid style={draw=black!20},
+  nodes near coords={\pgfmathprintnumber[fixed,precision=4]{\pgfplotspointmeta}},
+  nodes near coords style={font=\footnotesize\sffamily\bfseries, anchor=west, xshift=3pt}
+]
+\addplot[fill=white, draw=black, line width=0.5pt] coordinates {(0.8352,1) (0.7022,2) (0.6806,3) (0.6712,4) (0.6114,5) (0.5670,6) (0.5650,7) (0.5637,8) (0.3633,9) (0.3047,10)};
+\end{axis}
+\end{tikzpicture}
+\caption{NeuralTailor zero-shot edge-count accuracy by garment type: straight pants highest at 0.8352, T-shirts lowest at 0.3047 (2,410 meshes; $n$ per type 112--504).}
+\label{fig:nttypes}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: edge-count accuracy is the share of garments whose panels all have the correct number of edges, averaged over all meshes of each type; values from \texttt{outputs/nt\_eval\_full\_y270.json}.}
+\par\endgroup
+\end{figure}
+
+Figure~\ref{fig:nttypes} reveals a large spread across types. Straight pants and wb pants sit at 0.84 and 0.70, jumpsuits and sleeveless T-shirts at 0.68 and 0.67, the skirt variants cluster near 0.57, while the sleeveless dress and the T-shirt fall to 0.36 and 0.30. Performance varies substantially across garment types. T-shirt-related categories show relatively low edge-count accuracy, while straight pants achieve the highest score; this suggests that garment structure and pose variation may jointly affect reconstruction quality. The T-shirt also has the largest translation $L_2$ (15.10\,cm) and rotation $L_2$ (0.2976). To check whether the gap comes from alignment, an oracle-alignment diagnostic was run: the best yaw and position of each garment were derived from its ground-truth panels and then applied to the predicted panels. The result is \emph{worse} (0.138 panel count, 0.562 edge count). This suggests that coordinate alignment alone cannot explain the performance gap; the remaining discrepancy is consistent with a domain gap between T-pose training data and dynamic SewFactory renders (Table~\ref{tab:diag}).
+
+\begin{table}[htbp]
+\centering
+\tabfontsmall
+\begin{tabular}{@{}L{4.55cm}Q{1.75cm}Q{1.55cm}Q{1.6cm}L{4.5cm}@{}}
+\toprule
+\thd{Alignment scheme} & \thd{Panel count} & \thd{Edge count} & \thd{Transl.\ $L_2$ (cm)} & \thd{Finding} \\
+\midrule
+Centroid centring only & 0.075--0.10 & 0.22--0.23 & 12.8--14.1 & Orientation and height origin ignored; clearly insufficient \\
+Fixed canonical (yaw 270$^\circ$ + centroid + $y{-}100$\,cm) & 0.300 & 0.624 & --- & Selected; full evaluation gives 0.2345 / 0.5780 \\
+Oracle alignment (per-garment yaw and position from ground truth) & 0.138 & 0.562 & --- & Worse than the fixed scheme; coordinate alignment alone does not explain the gap \\
+\bottomrule
+\end{tabular}
+\caption{Alignment diagnostics on the 80-sample quick diagnostic subset under one protocol.}
+\label{tab:diag}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: the 80 samples (10 types $\times$ 8) form a quick diagnostic set used to choose the scheme; official numbers use all 2,410 meshes of the view; ``---'' marks quantities not recorded in that diagnostic round.}
+\par\endgroup
+\end{table}
+
+It must be stressed that 23.45\% and 57.80\% are zero-shot cross-dataset results and cannot be placed in the same column as Sewformer's in-distribution numbers. When NeuralTailor is retrained on SewFactory, the SewFormer paper reports 83.6\% panel count, 97.8\% edge count and 4.41\,cm shape $L_2$, which shows that the architecture works well on SewFactory; the zero-shot result measured here reflects the domain gap, not the ceiling of the method.
+
+\subsection{Panelformer: reproduction blocked, literature baseline recorded}
+\label{sec:panelformer}
+
+Panelformer's official repository has only a licence and a README on its main branch: no code, no release, no pre-trained weights, and the issues asking for code remain unanswered. Without the official implementation and weights, the method is not re-run in this round; only the numbers reported in Tables~1 and~2 of the WACV 2024 paper are recorded as a literature reference (Table~\ref{tab:panelformer}). The training and evaluation split used there differs from ours, so these numbers only indicate the order of magnitude of the single-2D-image route under in-distribution and cross-type settings; they do not enter our same-protocol conclusions.
+
+\begin{table}[htbp]
+\centering
+\tabfontsmall
+\begin{tabular}{@{}L{3.2cm}rrrrrr@{}}
+\toprule
+\thd{Setting} & \thd{Panel count} & \thd{Edge count} & \thd{Stitch P / R} & \thd{\makecell[r]{Shape $L_2$\\ (cm)}} & \thd{\makecell[r]{Rot.\ $L_2$}} & \thd{\makecell[r]{Transl.\ $L_2$\\ (cm)}} \\
+\midrule
+In-distribution (seen) & 99.8\% & 99.7\% & 98.9 / 99.9 & 1.9 & 0.01 & 1.78 \\
+Unseen type (unseen) & 97.3\% & 92.7\% & 83.3 / 81.1 & 5.4 & 0.01 & 7.24 \\
+\bottomrule
+\end{tabular}
+\caption{Panelformer reported values (literature reference only, not reproduced here; shape and translation $L_2$ are in cm, rotation $L_2$ is dimensionless; protocol differs from ours).}
+\label{tab:panelformer}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Source: Chen et al., \emph{Panelformer: Sewing Pattern Reconstruction from 2D Garment Images}, WACV 2024, Tables~1 and~2 (stitching precision/recall are computed on predicted patterns).}
+\par\endgroup
+\end{table}
+
+The direct consequence is that the three-method comparison lacks one corner. Three steps handle it: the thesis records the fact and the reason for the blocked reproduction; the literature numbers are kept in a separate table with a protocol note and never mixed with reproduced results; and by the end of M2 we decide whether to contact the authors for code or to build a minimal re-implementation. The latter is not on the main line, so that it does not eat into M1 and M3.
+
+\subsection{Unified evaluation framework (M1)}
+\label{sec:framework}
+
+The first step of the shared evaluation framework is to compare the metric definitions implemented in the two available official evaluators. The comparison shows that panel-vertex $L_2$ and the generic $L_2$ are defined identically in both codebases. The count metric has one detail-level difference: when deciding whether the number of panels is correct, Sewformer compares only the first two dimensions for empty panels while NeuralTailor compares all four; this only affects empty-panel samples and is negligible in practice, but it must be noted in the metric document. The stitch metric \texttt{PatternStitchPrecisionRecall} is implemented in the NeuralTailor evaluator; the Sewformer results reported here use its own stitch-F1 output, so the stitch implementations require an explicit protocol note before direct comparison. Reusable components now in place are: two fixed split files (full and smoke), the standalone evaluation entry point, the hard-link view builder for NeuralTailor (no data copied), the alignment options, the family-level stratified evaluator and an efficiency benchmark that records parameters, checkpoint size and forward latency under one CUDA-event protocol for both models (Section~\ref{sec:efficiency}). Still missing are the shared intermediate representation (panels, stitches and pose as JSON), the adapters between the two evaluators, and the one-page metric note.
+
+\subsection{Cross-method comparison}
+\label{sec:comparison}
+
+Listing the numbers obtained so far by training/evaluation domain yields Table~\ref{tab:comparison}; model size and latency are reported separately in Table~\ref{tab:efficiency} (Section~\ref{sec:efficiency}). Rows of the same method under different conditions must not be read as a ranking.
+
+\begin{table}[H]
+\centering
+\footnotesize\setlength{\tabcolsep}{2.6pt}\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{@{}L{2.5cm}L{2.2cm}Q{2.1cm}Q{2.1cm}L{1.8cm}Q{1.1cm}Q{1.05cm}Q{1.15cm}@{}}
+\toprule
+\thd{Method (protocol)} & \thd{Train / eval domain} & \thd{Panels} & \thd{Edges} & \thd{Stitch} & \thd{Shape $L_2$} & \thd{Rot.\ $L_2$} & \thd{Transl.\ $L_2$} \\
+\midrule
+Sewformer (ours, 81,936 samples) & In-distribution (fixed SewFactory subset) & 90.61\% & 97.93\% & F1 96.12\% & 3.63 & 0.0217 & 0.909 \\
+Sewformer (reported) & In-distribution (official test) & 88.7\% & 97.5\% & F1 95.7\% & 3.57 & 0.0205 & 0.693 \\
+NeuralTailor (ours, zero-shot, 2,410) & Cross-dataset (22.5k synthetic $\rightarrow$ SewFactory) & 23.45\% & 57.80\% & n/a & 15.10 & 0.2053 & 7.13 \\
+NeuralTailor (retrained, SewFormer paper) & In-distribution (retrained on SewFactory) & 83.6\% & 97.8\% & F1 84.5\% & 4.41 & 0.0300 & 1.050 \\
+NeuralTailor (reported) & Seen / unseen type & 99.7\% / 83.6\% & 99.7\% / 87.3\% & P/R 74.7 / 83.9 (unseen) & 1.5 / 5.2 & 0.04 / 0.07 & 1.46 / 3.22 \\
+Panelformer (reported, not reproduced) & Seen / unseen type & 99.8\% / 97.3\% & 99.7\% / 92.7\% & P/R 83.3 / 81.1 (unseen) & 1.9 / 5.4 & 0.01 / 0.01 & 1.78 / 7.24 \\
+\bottomrule
+\end{tabular}
+\caption{Three-method comparison stratified by train/evaluation domain; shape and translation $L_2$ are in cm, while rotation $L_2$ is dimensionless.}
+\label{tab:comparison}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Note 1 (metric consistency): the comparison tracks a common metric family where the required outputs are available; the $L_2$ definitions were checked in the two available official codebases; the count metric differs in one detail (empty-panel comparison uses 2 versus 4 dimensions); stitch metrics are measured for Sewformer only, not for NeuralTailor zero-shot, and are quoted from the paper for Panelformer.}
+\par\endgroup
+\end{table}
+
+\noindent{\footnotesize Note 2 (comparability): rows use different train/eval domains --- Sewformer rows are an in-distribution upper bound, the NeuralTailor zero-shot row a cross-dataset result, and the last three rows are literature values; none of them may be compared directly with the reproduced rows; the evaluation subset is a self-built fixed split, not the official test split.}
+
+\noindent{\footnotesize Note 3 (sources): Sewformer rows from \texttt{eval\_full\_v2.json}, NeuralTailor zero-shot row from \texttt{nt\_eval\_full\_y270.json} (both in \texttt{outputs/}); the remaining rows are reported in the Sewformer paper and the Panelformer paper (WACV 2024), collected in the ``Method comparison'' sheet of the experiment ledger.}
+
+\subsection{Efficiency: model size and inference latency}
+\label{sec:efficiency}
+
+Accuracy is only half of a deployment decision; the other half is how large the model is and how fast it runs. The two reproduced models were therefore benchmarked under one protocol (Section~\ref{sec:framework}): fp32 weights in evaluation mode, \texttt{torch.no\_grad}, CUDA events around the forward pass, five warm-up passes and the median of 30--50 timed iterations, at batch sizes 1 and 8 on the same RTX 5060 Ti. Table~\ref{tab:efficiency} lists the results.
+
+\begin{table}[htbp]
+\centering
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}L{2.15cm}L{3.1cm}Q{1.12cm}Q{1.15cm}Q{1.7cm}Q{1.7cm}Q{1.65cm}@{}}
+\toprule
+\thd{Model} & \thd{Input} & \thd{Params} & \thd{\makecell[r]{Ckpt\\(MB)}} & \thd{\makecell[r]{Latency\\bs 1}} & \thd{\makecell[r]{Latency\\bs 8}} & \thd{\makecell[r]{Peak GPU\\mem.\ (MB)}} \\
+\midrule
+Sewformer & Single RGB render, 1024$^2$ & 45.96\,M & 525.1 & 28.9 & 10.9 & 1,050 \\
+NeuralTailor & 2,000-point 3D point cloud & 1.84\,M & 21.2 & 25.0 & 6.2 & 404 \\
+\bottomrule
+\end{tabular}
+\caption{Efficiency benchmark under one protocol: fp32, evaluation mode, forward pass only, CUDA events, median of 30--50 iterations after five warm-ups, one RTX 5060 Ti 16\,GB. Latency is ms per sample; peak memory is measured at batch size 8.}
+\label{tab:efficiency}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: measured with the GPU otherwise idle by \texttt{tools/bench\_sewformer.py} and \texttt{tools/bench\_nt.py}; times are per sample and exclude data loading, image rendering and point-cloud sampling; peak memory is the CUDA allocator peak at batch size 8; source \texttt{outputs/bench\_sewformer.json} and \texttt{outputs/bench\_nt.json}.}
+\par\endgroup
+\end{table}
+
+Table~\ref{tab:efficiency} shows that the two reproduced models sit at opposite ends of the size--speed trade-off. Sewformer is 25 times larger (45.96\,M against 1.84\,M parameters; 525.1 against 21.2\,MB on disk), the expected price of an image encoder with a DETR-style set decoder against a compact point-cloud encoder. On this GPU the parameter gap turns into a much smaller latency gap: 28.9 versus 25.0\,ms per sample at batch size 1, and 10.9 versus 6.2\,ms per sample at batch size 8. Batching pays off for both models (2.7$\times$ faster per sample for Sewformer, 4.0$\times$ for NeuralTailor), and peak memory at batch size 8 --- 1,050\,MB against 404\,MB --- leaves ample headroom on a 16\,GB card. The cost that the table does not show is the cost of acquiring the input: Sewformer consumes a 1024$^2$ render, while NeuralTailor needs a 3D point cloud of the garment, which in practice means a scan or a reconstructed mesh. Since Sewformer's footprint is modest in absolute terms (a 525\,MB checkpoint, 10.9\,ms per sample at batch size 8), inference cost does not decide between the two input modalities; what can be acquired does. Panelformer, with no released code, has no entry yet; its efficiency line will be added if the reproduction is settled in M2.
+
+
+\subsection{Qualitative comparison}
+\label{sec:qualitative}
+The aggregate metrics say how often the topology is right and how far the outlines are, but not what a wrong pattern looks like. Two qualitative figures were exported from the same evaluation runs. For Sewformer, the predicted patterns of single garments and of combination garments were drawn with the same layout routine used for the ground truth (panels packed side by side, cubic chamfer edges rendered as B\'ezier curves), and three cases were picked by a shape-error proxy: the most accurate saved case, a median case and the worst saved case (Figure~\ref{fig:qualsf}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig/qual_sewformer.pdf}
+\caption{Sewformer qualitative results on SewFactory: input render (left), ground-truth pattern (middle) and prediction (right). (a) sleeveless jumpsuit, 6/6 panels and 14/14 stitches; (b) wb sleeveless dress, 6/6 panels and 12/12 stitches; (c) T-shirt with an 8-panel skirt, 14/14 panels, 28/28 stitches. Panel counts are right in all three; the errors are geometric.}
+\label{fig:qualsf}
+\end{figure}
+
+Figure~\ref{fig:qualsf} shows the pattern of errors that the aggregate numbers already hint at. In all three drawn cases the prediction has exactly the right number of panels and stitches, and the panel types are recognisable --- bodice fronts with a neckline, skirt gores, trouser legs. The remaining error is geometric: the predicted sleeve caps and armholes are shallower than the ground truth, skirt panels come out narrower and more regular than the flared ground-truth pieces, and the chamfer curves are approximated by straighter segments. In other words, Sewformer gets the \emph{structure} of the garment right and approximates the \emph{cutting line}; this is consistent with its shape $L_2$ of 3.63\,cm against a panel-count accuracy of 90.61\%. The same picture holds for the combination garments in (c): the model predicts both sub-garments in one pass, and the 6 T-shirt panels plus 8 skirt panels are all present.
+
+The contrast with NeuralTailor is stark (Figure~\ref{fig:qualnt}). On the illustrated garments, the zero-shot prediction invents or drops panels (5 instead of 4 for the sleeveless dress; 8 instead of 6 for the jumpsuit), turns curved armholes into rectangles, and stretches the back panels into long strips. The alignment diagnostic does not identify coordinate alignment as the main bottleneck (Table~\ref{tab:diag}). One plausible explanation is that a point cloud sampled from a posed, draped SewFactory mesh differs from the T-pose training clouds of NeuralTailor, affecting the panel-class and topology predictions.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{fig/qual_neuraltailor.pdf}
+\caption{NeuralTailor zero-shot results on SewFactory: (a) sleeveless dress, ground truth 4 panels versus 5 predicted, with rectangular body panels; (b) sleeveless jumpsuit, ground truth 6 panels versus 8 predicted, with strip-like back panels.}
+\label{fig:qualnt}
+\end{figure}
+
+Both figures were produced by scripts in the report folder, so the same routine can regenerate them for any garment in the ledger and extend the set to pose-gap illustrations in M3.
+
+
+% ================================================================ 3 RISKS
+\section{Risks and Issues}
+
+Two kinds of risk remain. The objective ones stem from external conditions: the evaluation set is a self-built subset, Panelformer's official code is unavailable, and a single 16\,GB GPU with limited disk constrains batch size and data volume. The subjective ones are gaps in execution: the attribution of the translation gap answers where the deviation sits but not yet why the sleeveless-T-shirt combinations are the hardest, the metric note is not written up, and the qualitative figures cover the typical cases but not yet the failure cases or the pose gap. Each item is paired with a mitigation and a deadline in Table~\ref{tab:risks}.
+
+\small
+\textbf{Working judgement.} Because the methods have not yet been evaluated under fully matched data and protocols, the thesis will not put the three methods into one ranking table. They are presented in three strata instead --- in-distribution upper bound, zero-shot cross-domain, and literature reference --- which protects the comparability of the conclusions and turns the gap between in-distribution and cross-domain performance into a finding in its own right.
+\par
+
+\begin{table}[H]
+\centering
+\scriptsize\setlength{\tabcolsep}{3.2pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}L{1.2cm}L{3.75cm}L{2.45cm}L{4.05cm}L{1.5cm}@{}}
+\toprule
+\thd{Type} & \thd{Issue} & \thd{Impact} & \thd{Mitigation} & \thd{Deadline} \\
+\midrule
+Objective & Subset is self-built (1,707 garments / 81,936 samples), not the official test split; Sewformer saw SewFactory during training & Optimistic; not directly tabulatable against cross-dataset methods & Labelled ``in-distribution upper bound'' and stratified in the comparison; kept as a limitation & Done; kept \\
+Objective & Translation $L_2$ is 31.18\% above the paper (0.909 vs.\ 0.693\,cm) & Only large deviation; likely to be questioned in the defence & Located by family (Table~\ref{tab:families}): single garments 0.62\,cm, three sleeveless-T-shirt combinations 1.42--2.20\,cm; mechanism and split composition still to check & Attribution done; follow-up in M2 \\
+Objective & Panelformer's repository has only a licence and a README; no code, no weights & One corner of the three-method comparison is missing & Paper numbers kept with a protocol note; contact the authors; minimal re-implementation or limitation & End of M2 \\
+Objective & NeuralTailor zero-shot scores are low (23.45\% panels, 57.80\% edges); pose-domain differences are a plausible contributor & Easy to misread as a weak method & Oracle-alignment diagnostic suggests alignment alone does not explain the gap; compare with the retrained 83.6\% / 97.8\% & Written up in M3 \\
+Subjective & Metric note not written; why the sleeveless-T-shirt combinations dominate the translation error is not explained & M1 exit deliverable missing; the attribution is descriptive only & Write the metric note (definitions, the count-metric difference, non-comparabilities); test sub-pattern error versus panel matching & Week 1 after mid-term \\
+Subjective & Qualitative figures cover the typical cases (3 Sewformer, 2 NeuralTailor), not yet failures or the pose gap & The structure-versus-geometry point is shown, but failure variety is thin & Extend the export to garments with wrong panel counts; add a pose-gap illustration from the NeuralTailor renders & Week 2 after mid-term \\
+Objective & Single RTX 5060 Ti 16\,GB; about 191\,GB free on drive D & Batch size capped; the full 290\,GB dataset and \texttt{simimages} cannot be downloaded & Inference only, batch size $\le 8$; keep the 22\,GB subset and hard-link views & Ongoing \\
+\bottomrule
+\end{tabular}
+\caption{Risks and issues: objective constraints and subjective gaps, each with a mitigation and a deadline.}
+\label{tab:risks}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: deadlines are relative weeks counted from the mid-term report; status and priority are maintained in the ``Risks and to-do'' sheet of the experiment ledger.}
+\par\endgroup
+\end{table}
+
+% ================================================================ 4 NEXT STEPS
+\section{Next Steps}
+
+\subsection{Remaining milestones}
+The remaining work follows M1, M2 and M3 in order and is expected to take four weeks. Three priorities stand out: first, close the evaluation framework into ``one entry point, one intermediate representation, one metric note'' so that the available evaluators report the shared metrics on their explicitly defined evaluation subsets through a common entry point; second, fill the main comparison table, close the follow-up on the translation gap and settle the Panelformer conclusion; third, produce qualitative comparison figures and a draft of the experiments chapter that can go straight into Stage 3 writing. Details are given in Table~\ref{tab:plan}.
+
+\begin{table}[H]
+\centering
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}L{3.3cm}L{1.7cm}XX@{}}
+\toprule
+\thd{Milestone} & \thd{Timing} & \thd{Main tasks} & \thd{Deliverables and acceptance} \\
+\midrule
+M1 Unified evaluation framework (40\% left) & Week 1 & Shared JSON representation (panels, stitches, pose); metric note; merge the Sewformer and NeuralTailor evaluation entry points & One command outputs six metrics plus efficiency on the fixed subset; one-page metric note \\
+M2 Cross-dataset comparison (40\% left) & Weeks 2--3 & Finalise the Panelformer conclusion (contact authors or minimal re-implementation); explain the sleeveless-T-shirt combination gap (sub-pattern error versus panel matching); optional point-cloud ablation (pose canonicalisation or $y$-origin sensitivity) & Comparison table populated where evidence is available; domain and protocol labelled per row, unavailable metrics and unreproduced results justified \\
+M3 Analysis \& outputs (60\% left) & Week 4 & Written pose-domain analysis; extend qualitative figures to failure cases and pose-gap illustrations; draft of the experiments chapter & Chapter draft with 6--8 figures and at least 5 tables, ready for Stage 3 \\
+\bottomrule
+\end{tabularx}
+\caption{Remaining milestone plan, in weeks counted from the mid-term report.}
+\label{tab:plan}
+\par\vspace{3pt}
+\begingroup\raggedright
+\noindent{\footnotesize Protocol: percentages left are the complement of milestone completion (M1 60\%, M2 60\%, M3 40\%); week 0 is the week of the mid-term report.}
+\par\endgroup
+\end{table}
+
+\subsection{Resources and support needed}
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt,topsep=3pt]
+  \item \textbf{Hardware.} The single RTX 5060 Ti 16\,GB and the current disk (about 191\,GB free on drive D) are sufficient for the remaining evaluation; no additional compute is requested at this stage.
+  \item \textbf{Panelformer.} If the authors release code and weights, about one more week of reproduction time is needed; the supervisor's view on whether it is worth waiting for would be helpful.
+  \item \textbf{Control experiment.} Retraining NeuralTailor on SewFactory to reproduce the 83.6\% in-distribution result of the SewFormer paper would need extra GPU time and confirmed training settings; it is listed as optional for now.
+  \item \textbf{Protocol decision.} Confirmation is requested on presenting the main comparison table in three strata (in-distribution upper bound / zero-shot cross-domain / literature reference).
+\end{itemize}
+
+
+% ================================================================ REFERENCES
+\section*{References}
+\begin{enumerate}[leftmargin=1.8em,itemsep=3pt,topsep=4pt,label={[\arabic*]}]
+  \item M.~Korosteleva and S.-H.~Lee. NeuralTailor: Reconstructing sewing pattern structures from 3D point clouds of garments. \emph{ACM Transactions on Graphics (SIGGRAPH)}, 2022. arXiv:2201.13063.
+  \item L.~Liu, X.~Xu, Z.~Lin, J.~Liang and S.~Yan. Towards garment sewing pattern reconstruction from a single image. arXiv:2311.04218, 2023.
+  \item C.-H.~Chen, J.-W.~Su, M.-C.~Hu, C.-Y.~Yao and H.-K.~Chu. Panelformer: Sewing pattern reconstruction from 2D garment images. \emph{IEEE/CVF WACV}, 2024, pp.~454--463.
+  \item X.~Li, C.~Yu, W.~Du, Y.~Jiang, T.~Xie, Y.~Chen, Y.~Yang and C.~Jiang. Dress-1-to-3: Single image to simulation-ready 3D outfit with diffusion prior and differentiable physics. arXiv:2502.03449, 2025.
+\end{enumerate}
+
+\end{document}

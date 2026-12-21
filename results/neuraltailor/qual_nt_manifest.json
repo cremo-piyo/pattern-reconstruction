@@ -1,0 +1,137 @@
+[
+  {
+    "type": "pants_straight_sides",
+    "garment": "pants_straight_sides_HKQSBIIA3A",
+    "datapoint": "pants_straight_sides/pants_straight_sides_HKQSBIIA3A",
+    "gt_spec": "D:/nt_view_smoke/pants_straight_sides/pants_straight_sides_HKQSBIIA3A/pants_straight_sides_HKQSBIIA3A_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/pants_straight_sides/pants_straight_sides/pants_straight_sides/_predspecification.json",
+    "n_panels_pred": 4,
+    "render_dir": "D:/sewfactory/data\\tee_sleeveless_ZTR561WN9B_pants_straight_sides_HKQSBIIA3A\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "tee_sleeveless_ZTR561WN9B_pants_straight_sides_HKQSBIIA3A"
+  },
+  {
+    "type": "pants_straight_sides",
+    "garment": "pants_straight_sides_ID9JLMCGL7",
+    "datapoint": "pants_straight_sides/pants_straight_sides_ID9JLMCGL7",
+    "gt_spec": "D:/nt_view_smoke/pants_straight_sides/pants_straight_sides_ID9JLMCGL7/pants_straight_sides_ID9JLMCGL7_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/pants_straight_sides/pants_straight_sides/pants_straight_sides/_predspecification.json",
+    "n_panels_pred": 7,
+    "render_dir": "D:/sewfactory/data\\tee_SVX14EVCIP_pants_straight_sides_ID9JLMCGL7\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "tee_SVX14EVCIP_pants_straight_sides_ID9JLMCGL7"
+  },
+  {
+    "type": "dress_sleeveless",
+    "garment": "dress_sleeveless_02OIQPCOWU",
+    "datapoint": "dress_sleeveless/dress_sleeveless_02OIQPCOWU",
+    "gt_spec": "D:/nt_view_smoke/dress_sleeveless/dress_sleeveless_02OIQPCOWU/dress_sleeveless_02OIQPCOWU_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/dress_sleeveless/dress_sleeveless/dress_sleeveless/_predspecification.json",
+    "n_panels_pred": 3,
+    "render_dir": "D:/sewfactory/data\\dress_sleeveless_02OIQPCOWU\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "dress_sleeveless_02OIQPCOWU"
+  },
+  {
+    "type": "dress_sleeveless",
+    "garment": "dress_sleeveless_09TBE1ATRH",
+    "datapoint": "dress_sleeveless/dress_sleeveless_09TBE1ATRH",
+    "gt_spec": "D:/nt_view_smoke/dress_sleeveless/dress_sleeveless_09TBE1ATRH/dress_sleeveless_09TBE1ATRH_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/dress_sleeveless/dress_sleeveless/dress_sleeveless/_predspecification.json",
+    "n_panels_pred": 5,
+    "render_dir": "D:/sewfactory/data\\dress_sleeveless_09TBE1ATRH\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "dress_sleeveless_09TBE1ATRH"
+  },
+  {
+    "type": "tee",
+    "garment": "tee_0674ORC8K1",
+    "datapoint": "tee/tee_0674ORC8K1",
+    "gt_spec": "D:/nt_view_smoke/tee/tee_0674ORC8K1/tee_0674ORC8K1_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/tee/tee/tee/_predspecification.json",
+    "n_panels_pred": 4,
+    "render_dir": "D:/sewfactory/data\\tee_0674ORC8K1_skirt_8_panels_ZEXDU6SRW3\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "tee_0674ORC8K1_skirt_8_panels_ZEXDU6SRW3"
+  },
+  {
+    "type": "tee",
+    "garment": "tee_087OM9VT0N",
+    "datapoint": "tee/tee_087OM9VT0N",
+    "gt_spec": "D:/nt_view_smoke/tee/tee_087OM9VT0N/tee_087OM9VT0N_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/tee/tee/tee/_predspecification.json",
+    "n_panels_pred": 7,
+    "render_dir": "D:/sewfactory/data\\tee_087OM9VT0N_pants_straight_sides_TUL6ZDALPZ\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "tee_087OM9VT0N_pants_straight_sides_TUL6ZDALPZ"
+  },
+  {
+    "type": "jumpsuit_sleeveless",
+    "garment": "jumpsuit_sleeveless_AJ02TBK5LJ",
+    "datapoint": "jumpsuit_sleeveless/jumpsuit_sleeveless_AJ02TBK5LJ",
+    "gt_spec": "D:/nt_view_smoke/jumpsuit_sleeveless/jumpsuit_sleeveless_AJ02TBK5LJ/jumpsuit_sleeveless_AJ02TBK5LJ_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/jumpsuit_sleeveless/jumpsuit_sleeveless/jumpsuit_sleeveless/_predspecification.json",
+    "n_panels_pred": 7,
+    "render_dir": "D:/sewfactory/data\\jumpsuit_sleeveless_AJ02TBK5LJ\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "jumpsuit_sleeveless_AJ02TBK5LJ"
+  },
+  {
+    "type": "jumpsuit_sleeveless",
+    "garment": "jumpsuit_sleeveless_AR2QMLDF0G",
+    "datapoint": "jumpsuit_sleeveless/jumpsuit_sleeveless_AR2QMLDF0G",
+    "gt_spec": "D:/nt_view_smoke/jumpsuit_sleeveless/jumpsuit_sleeveless_AR2QMLDF0G/jumpsuit_sleeveless_AR2QMLDF0G_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/jumpsuit_sleeveless/jumpsuit_sleeveless/jumpsuit_sleeveless/_predspecification.json",
+    "n_panels_pred": 8,
+    "render_dir": "D:/sewfactory/data\\jumpsuit_sleeveless_AR2QMLDF0G\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "jumpsuit_sleeveless_AR2QMLDF0G"
+  },
+  {
+    "type": "skirt_4_panels",
+    "garment": "skirt_4_panels_01LNACOQ4G",
+    "datapoint": "skirt_4_panels/skirt_4_panels_01LNACOQ4G",
+    "gt_spec": "D:/nt_view_smoke/skirt_4_panels/skirt_4_panels_01LNACOQ4G/skirt_4_panels_01LNACOQ4G_specification.json",
+    "pred_spec": "C:/Users/Administrator/Desktop/sw/neuraltailor/outputs/qual_nt/skirt_4_panels/skirt_4_panels/skirt_4_panels/_predspecification.json",
+    "n_panels_pred": 7,
+    "render_dir": "D:/sewfactory/data\\tee_sleeveless_BQ50KOOUL2_skirt_4_panels_01LNACOQ4G\\renders",
+    "renders": [
+      "-0050_0_30.png",
+      "-0050_120_0.png",
+      "-0050_120_30.png"
+    ],
+    "source_folder": "tee_sleeveless_BQ50KOOUL2_skirt_4_panels_01LNACOQ4G"
+  }
+]

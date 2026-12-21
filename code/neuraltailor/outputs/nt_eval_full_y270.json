@@ -1,0 +1,117 @@
+{
+  "view": "D:/nt_view",
+  "yaw": 270,
+  "y0": 100.0,
+  "n_total": 2410,
+  "per_type": {
+    "dress_sleeveless": {
+      "num_panels_accuracy": 0.265625,
+      "num_edges_accuracy": 0.36328125,
+      "panel_shape_l2": 22.481006622314453,
+      "rotation_l2": 0.21059052646160126,
+      "translation_l2": 6.609715461730957,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 17.356828689575195,
+      "n": 320
+    },
+    "jumpsuit_sleeveless": {
+      "num_panels_accuracy": 0.1130952388048172,
+      "num_edges_accuracy": 0.6805557608604431,
+      "panel_shape_l2": 12.62431526184082,
+      "rotation_l2": 0.22097495198249817,
+      "translation_l2": 7.770945072174072,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 7.5835747718811035,
+      "n": 504
+    },
+    "pants_straight_sides": {
+      "num_panels_accuracy": 0.16856060922145844,
+      "num_edges_accuracy": 0.8352272510528564,
+      "panel_shape_l2": 11.605151176452637,
+      "rotation_l2": 0.17638975381851196,
+      "translation_l2": 5.15094518661499,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 5.767226219177246,
+      "n": 174
+    },
+    "skirt_2_panels": {
+      "num_panels_accuracy": 0.240196093916893,
+      "num_edges_accuracy": 0.563725471496582,
+      "panel_shape_l2": 21.252103805541992,
+      "rotation_l2": 0.17625734210014343,
+      "translation_l2": 3.659151792526245,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 14.870356559753418,
+      "n": 134
+    },
+    "skirt_4_panels": {
+      "num_panels_accuracy": 0.2678571343421936,
+      "num_edges_accuracy": 0.5669642686843872,
+      "panel_shape_l2": 17.504560470581055,
+      "rotation_l2": 0.183430477976799,
+      "translation_l2": 4.006591320037842,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 16.45766258239746,
+      "n": 112
+    },
+    "skirt_8_panels": {
+      "num_panels_accuracy": 0.2697368562221527,
+      "num_edges_accuracy": 0.5649670958518982,
+      "panel_shape_l2": 17.68532371520996,
+      "rotation_l2": 0.25390151143074036,
+      "translation_l2": 5.112849712371826,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 7.88938045501709,
+      "n": 147
+    },
+    "tee": {
+      "num_panels_accuracy": 0.1917293220758438,
+      "num_edges_accuracy": 0.3046679198741913,
+      "panel_shape_l2": 17.88020896911621,
+      "rotation_l2": 0.29761019349098206,
+      "translation_l2": 15.100773811340332,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 17.380216598510742,
+      "n": 303
+    },
+    "tee_sleeveless": {
+      "num_panels_accuracy": 0.38499999046325684,
+      "num_edges_accuracy": 0.6712499856948853,
+      "panel_shape_l2": 11.973855972290039,
+      "rotation_l2": 0.12080618739128113,
+      "translation_l2": 4.839929580688477,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 9.101677894592285,
+      "n": 400
+    },
+    "wb_dress_sleeveless": {
+      "num_panels_accuracy": 0.30434781312942505,
+      "num_edges_accuracy": 0.6114130616188049,
+      "panel_shape_l2": 10.395720481872559,
+      "rotation_l2": 0.2119586020708084,
+      "translation_l2": 6.840966701507568,
+      "corr_num_edges_accuracy": 0.6742753982543945,
+      "corr_panel_shape_l2": 9.03454303741455,
+      "n": 180
+    },
+    "wb_pants_straight": {
+      "num_panels_accuracy": 0.18382352590560913,
+      "num_edges_accuracy": 0.7022059559822083,
+      "panel_shape_l2": 9.85290813446045,
+      "rotation_l2": 0.20065857470035553,
+      "translation_l2": 6.073360919952393,
+      "corr_num_edges_accuracy": NaN,
+      "corr_panel_shape_l2": 7.419323444366455,
+      "n": 136
+    }
+  },
+  "overall": {
+    "num_panels_accuracy": 0.23445797780861002,
+    "num_edges_accuracy": 0.5780239645747228,
+    "panel_shape_l2": 15.104721777666654,
+    "rotation_l2": 0.20534392493889045,
+    "translation_l2": 7.1317180874931365,
+    "corr_num_edges_accuracy": NaN,
+    "corr_panel_shape_l2": 11.169108574815805
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "NeuralTailor (GarmentSegmentPattern3D, att)",
+  "params_total": 1842589,
+  "params_trainable": 1842589,
+  "params_million": 1.842589,
+  "checkpoint_file_MB": 21.15944004058838,
+  "input": "2000-point 3D point cloud sampled from the garment mesh",
+  "dtype": "fp32",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "batch1": {
+    "batch_size": 1,
+    "ms_per_batch_gpu_median": 25.020719528198242,
+    "ms_per_batch_gpu_mean": 25.01525764465332,
+    "ms_per_sample_gpu_median": 25.020719528198242,
+    "ms_per_batch_wall_median": 25.417400000151247,
+    "ms_per_sample_wall_median": 25.417400000151247,
+    "n_iters": 50
+  },
+  "batch8": {
+    "batch_size": 8,
+    "ms_per_batch_gpu_median": 49.45526313781738,
+    "ms_per_batch_gpu_mean": 49.513168487548825,
+    "ms_per_sample_gpu_median": 6.181907892227173,
+    "ms_per_batch_wall_median": 49.9087000007421,
+    "ms_per_sample_wall_median": 6.238587500092763,
+    "n_iters": 50
+  },
+  "peak_gpu_mem_MB_batch8": 403.76416015625
+}

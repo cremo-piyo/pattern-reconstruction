@@ -1,0 +1,154 @@
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+D:\miniconda3\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+GarmentDetrDataset::Info::Collecting all datasets (no sub-folders) to use
+GarmentDetrDataset::Info::Total valid datanames is 81936
+GarmentDetrDataset::Info::Storing datapoints ground_truth info in memory
+255
+No Test set, Stop
+RealisticDatasetDetrWrapper::Loading data split from data_configs/eval_split_full.json
+progress 0, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1
+progress 1000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=1001
+progress 2000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=2001
+progress 3000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=3001
+progress 4000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=4001
+progress 5000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=5001
+progress 6000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=6001
+progress 7000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=7001
+progress 8000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=8001
+progress 9000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=9001
+progress 10000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=10001
+progress 11000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=11001
+progress 12000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=12001
+progress 13000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=13001
+progress 14000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=14001
+progress 15000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=15001
+progress 16000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=16001
+progress 17000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=17001
+progress 18000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=18001
+progress 19000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=19001
+progress 20000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=20001
+progress 21000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=21001
+progress 22000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=22001
+progress 23000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=23001
+progress 24000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=24001
+progress 25000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=25001
+progress 26000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=26001
+progress 27000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=27001
+progress 28000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=28001
+progress 29000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=29001
+progress 30000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=30001
+progress 31000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=31001
+progress 32000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=32001
+progress 33000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=33001
+progress 34000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=34001
+progress 35000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=35001
+progress 36000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=36001
+progress 37000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=37001
+progress 38000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=38001
+progress 39000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=39001
+progress 40000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=40001
+progress 41000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=41001
+progress 42000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=42001
+progress 43000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=43001
+progress 44000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=44001
+progress 45000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=45001
+progress 46000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=46001
+progress 47000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=47001
+progress 48000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=48001
+progress 49000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=49001
+progress 50000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=50001
+progress 51000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=51001
+progress 52000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=52001
+progress 53000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=53001
+progress 54000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=54001
+progress 55000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=55001
+progress 56000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=56001
+progress 57000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=57001
+progress 58000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=58001
+progress 59000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=59001
+progress 60000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=60001
+progress 61000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=61001
+progress 62000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=62001
+progress 63000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=63001
+progress 64000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=64001
+progress 65000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=65001
+progress 66000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=66001
+progress 67000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=67001
+progress 68000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=68001
+progress 69000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=69001
+progress 70000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=70001
+progress 71000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=71001
+progress 72000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=72001
+progress 73000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=73001
+progress 74000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=74001
+progress 75000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=75001
+progress 76000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=76001
+progress 77000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=77001
+progress 78000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=78001
+progress 79000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=79001
+progress 80000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=80001
+progress 81000, #Train_Ids=0, #Valid_Ids=0, #Test_Ids=81001
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 81936
+RealisticDatasetDetrWrapper:: Load Dataset split: data_configs/eval_split_full.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+qualitative targets: 1 garments
+RealisticDatasetDetrWrapper::Loading data split from C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_wb_pants_straight.json
+RealisticDatasetDetrWrapper::Warning::Failed to create balanced batches for training. Using default sampling
+No Multiprocess
+RealisticDatasetDetrWrapper::Info::training subset is empty -- skip train loader
+RealisticDatasetDetrWrapper::Dataset split: None / None / 48
+RealisticDatasetDetrWrapper:: Load Dataset split: C:\Users\Administrator\Desktop\sw\sewformer\Sewformer\outputs\_tmp_splits\tee_wb_pants_straight.json 
+GarmentDetrDataset::Using data normalization for features & ground truth
+GarmentDetrDataset::Using stats from config
+{'gt_scale': {'outlines': [26.674109, 29.560705, 1, 1], 'rotations': [1.3826834, 1.9238795, 1.2877939, 1.0], 'stitch_tags': [119.964195, 109.62911, 105.657364], 'translations': [109.58753, 51.449017, 37.846794]}, 'gt_shift': {'outlines': [0.0, 0.0, 0, 0], 'rotations': [-0.38268343, -0.9238795, -1.0, 0.0], 'stitch_tags': [-59.99474, -78.23346, -52.926674], 'translations': [-55.25636, -20.001333, -17.086796]}}
+=== family tee + wb_pants_straight: 1 garments, 48 datapoints, 6 batches ===
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw\sewformer\SewFactory\packages\pattern\core.py:651: SyntaxWarning: invalid escape sequence '\c'
+  Update the list of parameter\constraint influence with the new edge ids of given panel.
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+C:\Users\Administrator\Desktop\sw/SewFactory/packages
+  saved qualitative: tee_1I8WXUF2ZY_wb_pants_straight_TFZBVTEV6A (tee + wb_pants_straight) shape_proxy=4.69
+--- tee + wb_pants_straight: 1.0 panels, 1.0 edges, shape 1.6785030364990234, trans 0.8028153081734976  [44s]
+checkpoint -> outputs/_test_byfamily2.json
+ALL DONE

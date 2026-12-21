@@ -1,0 +1,30 @@
+{
+  "model": "Sewformer (DETR-style 2D)",
+  "params_total": 45957130,
+  "params_trainable": 45734730,
+  "params_million": 45.95713,
+  "checkpoint_file_MB": 525.1178350448608,
+  "input": "single RGB render 1024x1024 (resized per config)",
+  "dtype": "fp32",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.11.0+cu128",
+  "batch1": {
+    "batch_size": 1,
+    "ms_per_batch_gpu_median": 28.8820161819458,
+    "ms_per_batch_gpu_mean": 29.096316655476887,
+    "ms_per_sample_gpu_median": 28.8820161819458,
+    "ms_per_batch_wall_median": 30.52819999993517,
+    "ms_per_sample_wall_median": 30.52819999993517,
+    "n_iters": 30
+  },
+  "batch8": {
+    "batch_size": 8,
+    "ms_per_batch_gpu_median": 86.99411392211914,
+    "ms_per_batch_gpu_mean": 87.2432846069336,
+    "ms_per_sample_gpu_median": 10.874264240264893,
+    "ms_per_batch_wall_median": 88.94639999925857,
+    "ms_per_sample_wall_median": 11.118299999907322,
+    "n_iters": 30
+  },
+  "peak_gpu_mem_MB_batch8": 1049.513671875
+}
